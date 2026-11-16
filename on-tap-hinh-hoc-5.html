@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ôn tập Hình học Toán 5</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap">
+<style>
+:root{--ink:#1b2a41;--paper:#fbfdff;--line:#d3e6f3;--card:#fff;--acc:#0b8f8c;--soft:#e6f5f4;--ok:#1a8f4c;--okb:#e3f6ea;--bad:#c9372c;--badb:#fdeae8;--mute:#5b6b7f;--sol:#fff8e6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#e6eef5;--paper:#0f1d27;--line:#1c3342;--card:#162735;--acc:#4fd1c5;--soft:#143236;--ok:#5fd68a;--okb:#13301f;--bad:#ff8a80;--badb:#3a1a18;--mute:#9fb2c4;--sol:#2b2718}}
+:root[data-theme="dark"]{--ink:#e6eef5;--paper:#0f1d27;--line:#1c3342;--card:#162735;--acc:#4fd1c5;--soft:#143236;--ok:#5fd68a;--okb:#13301f;--bad:#ff8a80;--badb:#3a1a18;--mute:#9fb2c4;--sol:#2b2718}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;font:16px/1.6 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background-color:var(--paper);
+background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:24px 24px}
+header,.tabs,main{max-width:1040px;margin-left:auto;margin-right:auto}
+header{padding:28px 16px 0}
+.back{display:inline-block;margin-bottom:14px;color:var(--acc);font-weight:700;text-decoration:none}
+.back:hover{text-decoration:underline}
+h1{font-size:1.6rem;line-height:1.25;margin:8px 0 4px;font-weight:800}
+.sub{color:var(--mute);margin:0 0 18px;font-size:.95rem}
+.tabs{display:flex;gap:10px;padding:8px 16px;position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--paper)}
+.tabs button{flex:1;padding:10px;border:2px solid var(--ink);background:var(--card);color:var(--ink);border-radius:12px;font:700 1rem "Be Vietnam Pro",system-ui,sans-serif;cursor:pointer}
+.tabs button.on{background:var(--acc);border-color:var(--ink);color:#fff;box-shadow:4px 4px 0 var(--ink)}
+main{padding:12px 16px 48px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:16px;box-shadow:6px 6px 0 var(--acc)}
+.card h3{margin:0 0 6px;color:var(--ink);font-size:1.15rem;font-weight:800}
+.card p{margin:4px 0}
+.f{background:var(--soft);border-radius:8px;padding:6px 10px;margin:6px 0;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92rem;overflow-x:auto}
+.note{color:var(--mute);font-size:.88rem}
+.q{background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:16px;margin-bottom:20px;box-shadow:6px 6px 0 var(--acc)}
+.q.ok{box-shadow:6px 6px 0 var(--ok)}.q.bad{box-shadow:6px 6px 0 var(--bad)}
+.q h4{margin:0 0 6px;color:var(--acc);font-size:1.05rem;font-weight:800}
+.part{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0}
+.part label{flex:1 1 160px}
+.part input{width:130px;padding:8px;border:2px solid var(--ink);border-radius:10px;background:var(--paper);color:var(--ink);font:inherit}
+.part .u{color:var(--mute);min-width:48px}
+.part.ok input{border-color:var(--ok);background:var(--okb)}
+.part.bad input{border-color:var(--bad);background:var(--badb)}
+.fb{font-weight:700;margin-top:4px}
+.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}
+.btn{padding:9px 18px;border:2px solid var(--ink);border-radius:10px;background:var(--acc);color:#fff;font:700 .95rem "Be Vietnam Pro",system-ui,sans-serif;cursor:pointer;margin-right:8px}
+.btn.g{background:var(--card);color:var(--ink)}
+.sol{background:var(--sol);border:2px dashed var(--ink);border-radius:10px;padding:10px 12px;margin-top:12px;display:none}
+.sol.show{display:block}
+.sol b{display:block;margin-bottom:4px}
+.score{position:sticky;top:calc(env(safe-area-inset-top,0px) + 58px);background:var(--card);border:2px solid var(--ink);border-radius:12px;padding:8px 12px;margin-bottom:18px;z-index:4;font-weight:700}
+svg{max-width:150px;display:block;margin:6px 0}
+.card svg{max-width:100%;width:170px;margin:4px auto 8px}
+.card svg .s{fill:var(--soft);stroke:var(--acc);stroke-width:2;stroke-linejoin:round}
+.card svg .d{stroke:var(--bad);stroke-width:1.5;stroke-dasharray:4 3;fill:none}
+.card svg .l{stroke:var(--acc);stroke-width:2;fill:none}
+.card svg .t{font:italic 600 12px "Be Vietnam Pro",system-ui,sans-serif;fill:var(--ink)}
+.card svg .k{fill:none;stroke:var(--bad);stroke-width:1.2}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><a class="back" href="lop5.html">← Về Lớp 5</a><h1>📐 Ôn tập Hình học – Toán lớp 5</h1><div class="sub">Lý thuyết &amp; bài tập tự luyện có chấm điểm</div></header>
+<div class="tabs"><button id="t1" class="on">Lý thuyết</button><button id="t2">Bài tập</button></div>
+<main>
+<section id="p1">
+<div class="grid">
+<div class="card"><h3>Hình vuông</h3><svg viewBox="0 0 170 90"><rect class="s" x="50" y="8" width="70" height="70"/><text class="t" x="81" y="88">a</text><text class="t" x="126" y="47">a</text></svg><div class="f">P = a × 4<br>S = a × a</div><p class="note">a: cạnh; a = P : 4</p></div>
+<div class="card"><h3>Hình chữ nhật</h3><svg viewBox="0 0 170 90"><rect class="s" x="20" y="10" width="110" height="60"/><text class="t" x="72" y="85">a (dài)</text><text class="t" x="136" y="44">b (rộng)</text></svg><div class="f">P = (a + b) × 2<br>S = a × b</div><p class="note">a: chiều dài, b: chiều rộng</p></div>
+<div class="card"><h3>Hình bình hành</h3><svg viewBox="0 0 170 90"><polygon class="s" points="15,70 115,70 145,18 45,18"/><line class="d" x1="45" y1="18" x2="45" y2="70"/><path class="k" d="M45 62h7v8"/><text class="t" x="26" y="48">h</text><text class="t" x="62" y="84">a (đáy)</text><text class="t" x="132" y="48">b</text></svg><div class="f">P = (a + b) × 2<br>S = a × h</div><p class="note">a: đáy, b: cạnh bên, h: chiều cao</p></div>
+<div class="card"><h3>Hình thoi</h3><svg viewBox="0 0 170 90"><polygon class="s" points="85,4 135,45 85,86 35,45"/><line class="d" x1="35" y1="45" x2="135" y2="45"/><line class="d" x1="85" y1="4" x2="85" y2="86"/><text class="t" x="108" y="40">m</text><text class="t" x="90" y="22">n</text></svg><div class="f">S = (m × n) : 2</div><p class="note">m, n: hai đường chéo</p></div>
+<div class="card"><h3>Hình tam giác</h3><svg viewBox="0 0 170 90"><polygon class="s" points="15,72 150,72 60,10"/><line class="d" x1="60" y1="10" x2="60" y2="72"/><path class="k" d="M60 64h7v8"/><text class="t" x="44" y="46">h</text><text class="t" x="96" y="86">a (đáy)</text></svg><div class="f">S = (a × h) : 2<br>h = S × 2 : a<br>a = S × 2 : h</div><p class="note">a: đáy, h: chiều cao tương ứng</p></div>
+<div class="card"><h3>Hình thang</h3><svg viewBox="0 0 170 90"><polygon class="s" points="15,72 150,72 120,16 50,16"/><line class="d" x1="50" y1="16" x2="50" y2="72"/><path class="k" d="M50 64h7v8"/><text class="t" x="82" y="11">b</text><text class="t" x="34" y="46">h</text><text class="t" x="82" y="86">a</text></svg><div class="f">S = (a + b) × h : 2</div><p class="note">a, b: hai đáy; h: chiều cao</p></div>
+<div class="card"><h3>Hình tròn</h3><svg viewBox="0 0 170 90"><circle class="s" cx="85" cy="45" r="40"/><line class="l" x1="85" y1="45" x2="125" y2="45"/><circle cx="85" cy="45" r="2.5" fill="var(--ink)"/><text class="t" x="76" y="40">O</text><text class="t" x="102" y="40">r</text></svg><div class="f">C = r × 2 × 3,14 = d × 3,14<br>S = r × r × 3,14<br>r = d : 2</div><p class="note">r: bán kính, d: đường kính, C: chu vi</p></div>
+<div class="card"><h3>Hình hộp chữ nhật</h3><svg viewBox="0 0 170 90"><polygon class="s" points="20,38 110,38 140,16 50,16"/><polygon class="s" points="110,38 140,16 140,56 110,78"/><rect class="s" x="20" y="38" width="90" height="40"/><text class="t" x="60" y="89">a</text><text class="t" x="146" y="32">b</text><text class="t" x="114" y="62">c</text></svg><div class="f">Sxq = (a + b) × 2 × c<br>Stp = Sxq + S đáy × 2<br>V = a × b × c</div><p class="note">a, b: cạnh đáy; c: chiều cao. Chiều cao = V : S đáy</p></div>
+<div class="card"><h3>Hình lập phương</h3><svg viewBox="0 0 170 90"><polygon class="s" points="40,32 95,32 119,12 64,12"/><polygon class="s" points="95,32 119,12 119,58 95,78"/><rect class="s" x="40" y="32" width="55" height="46"/><text class="t" x="64" y="89">a</text><text class="t" x="125" y="40">a</text><text class="t" x="30" y="58">a</text></svg><div class="f">Sxq = a × a × 4<br>Stp = a × a × 6<br>V = a × a × a</div><p class="note">a: độ dài cạnh</p></div>
+<div class="card"><h3>Mẹo &amp; đổi đơn vị</h3><p>• Đổi cùng đơn vị trước khi tính.</p><p>• 1 m³ = 1000 dm³ = 1000 lít</p><p>• Bể không nắp: Stp = Sxq + 1 đáy.</p><p>• Mực nước: h = V nước : S đáy.</p><p>• Diện tích sơn phòng = Sxq + trần − cửa.</p></div>
+</div>
+</section>
+<section id="p2" hidden>
+<div class="score" id="score"></div>
+<div id="qs"></div>
+</section>
+</main>
+<p style="text-align:center;color:var(--mute);font-size:.85rem;margin:0 0 24px">© Copyright@kira</p>
+<script>
+var Q=[
+{t:"Một hình tam giác có đáy 14 cm và chiều cao 90 mm. Tính diện tích hình tam giác đó.",p:[["Diện tích","cm²",63]],s:"Đổi: 90 mm = 9 cm<br>Diện tích: 14 × 9 : 2 = 63 (cm²)"},
+{t:"Một thửa ruộng hình thang có đáy lớn 130 m, đáy bé bằng 4/5 đáy lớn. Đáy bé dài hơn chiều cao 6 m. Trung bình cứ 50 m² thu hoạch được 32,5 kg thóc. Tính số tạ thóc thu hoạch được trên thửa ruộng đó.",p:[["Số tạ thóc","tạ",74.529]],s:"Đáy bé: 130 × 4/5 = 104 (m)<br>Chiều cao: 104 − 6 = 98 (m)<br>Diện tích: (130 + 104) × 98 : 2 = 11 466 (m²)<br>Số kg thóc: 11 466 : 50 × 32,5 = 7452,9 (kg) = 74,529 tạ"},
+{t:"Đường kính của một bánh xe đạp là 60 cm. Để đi được quãng đường 1884 m thì mỗi bánh xe phải lăn bao nhiêu vòng?",p:[["Số vòng","vòng",1000]],s:"Chu vi bánh xe: 60 × 3,14 = 188,4 (cm) = 1,884 (m)<br>Số vòng: 1884 : 1,884 = 1000 (vòng)"},
+{t:"Sân trường hình chữ nhật có chiều dài 45 m và hơn chiều rộng 7 m. Chính giữa sân có một bồn hoa hình tròn đường kính 3,2 m. Tính diện tích sân trường còn lại.",p:[["Diện tích còn lại","m²",1701.9616]],s:"Chiều rộng: 45 − 7 = 38 (m)<br>Diện tích sân: 45 × 38 = 1710 (m²)<br>Bán kính bồn hoa: 3,2 : 2 = 1,6 (m)<br>Diện tích bồn hoa: 1,6 × 1,6 × 3,14 = 8,0384 (m²)<br>Diện tích còn lại: 1710 − 8,0384 = 1701,9616 (m²)"},
+{t:"Cho hình vuông ABCD có chu vi 48 dm, bên trong có hình tròn nội tiếp (tiếp xúc 4 cạnh). Tính diện tích phần tô đậm (phần hình vuông nằm ngoài hình tròn).",fig:1,p:[["Diện tích phần tô đậm","dm²",30.96]],s:"Cạnh hình vuông: 48 : 4 = 12 (dm)<br>Diện tích hình vuông: 12 × 12 = 144 (dm²)<br>Bán kính hình tròn: 12 : 2 = 6 (dm)<br>Diện tích hình tròn: 6 × 6 × 3,14 = 113,04 (dm²)<br>Phần tô đậm: 144 − 113,04 = 30,96 (dm²)"},
+{t:"Một thùng bánh hình hộp chữ nhật có các kích thước 3 dm, 20 cm và 1,28 dm. Người ta xếp các hộp bánh hình lập phương cạnh 8 cm vào thùng. Hỏi thùng đựng được bao nhiêu hộp bánh?",p:[["Số hộp bánh","hộp",15]],s:"Đổi: 3 dm = 30 cm; 1,28 dm = 12,8 cm<br>Thể tích thùng: 30 × 20 × 12,8 = 7680 (cm³)<br>Thể tích 1 hộp: 8 × 8 × 8 = 512 (cm³)<br>Số hộp: 7680 : 512 = 15 (hộp)"},
+{t:"Một bể cá hình hộp chữ nhật dài 2,5 m, rộng 1,6 m, cao 1,4 m. a) Tính diện tích kính dùng làm bể (bể không nắp). b) Mực nước cao bằng 3/4 chiều cao bể. Hỏi bể chứa bao nhiêu lít nước?",p:[["a) Diện tích kính","m²",15.48],["b) Lượng nước","lít",4200]],s:"a) Sxq: (2,5 + 1,6) × 2 × 1,4 = 11,48 (m²)<br>Diện tích đáy: 2,5 × 1,6 = 4 (m²)<br>Diện tích kính: 11,48 + 4 = 15,48 (m²)<br>b) Thể tích bể: 2,5 × 1,6 × 1,4 = 5,6 (m³) = 5600 lít<br>Lượng nước: 5600 × 3/4 = 4200 (lít)"},
+{t:"Một bể nước hình hộp chữ nhật dài 4,5 m, rộng 2,5 m, cao 1,8 m. a) Tính diện tích xung quanh và diện tích toàn phần. b) Bể chứa được nhiều nhất bao nhiêu lít nước? c) Trong bể đang có 16,2 m³ nước. Tính chiều cao mực nước.",p:[["a) Diện tích xung quanh","m²",25.2],["a) Diện tích toàn phần","m²",47.7],["b) Sức chứa tối đa","lít",20250],["c) Chiều cao mực nước","m",1.44]],s:"a) Sxq: (4,5 + 2,5) × 2 × 1,8 = 25,2 (m²)<br>Diện tích đáy: 4,5 × 2,5 = 11,25 (m²)<br>Stp: 25,2 + 11,25 × 2 = 47,7 (m²)<br>b) V = 4,5 × 2,5 × 1,8 = 20,25 (m³) = 20 250 lít<br>c) Chiều cao nước: 16,2 : 11,25 = 1,44 (m)"},
+{t:"Một phòng học hình hộp chữ nhật dài 8 m, rộng 6 m, cao 3,5 m. Người ta sơn trần nhà và bốn bức tường phía trong. a) Tính diện tích cần sơn, biết diện tích các cửa là 15 m². b) Mỗi mét vuông sơn giá 25 000 đồng. Hỏi sơn phòng hết bao nhiêu tiền?",p:[["a) Diện tích cần sơn","m²",131],["b) Số tiền","đồng",3275000]],s:"a) Sxq: (8 + 6) × 2 × 3,5 = 98 (m²)<br>Diện tích trần: 8 × 6 = 48 (m²)<br>Diện tích cần sơn: 98 + 48 − 15 = 131 (m²)<br>b) Số tiền: 25 000 × 131 = 3 275 000 (đồng)"},
+{t:"Một hình lập phương có diện tích toàn phần là 384 cm². Tính thể tích hình lập phương.",p:[["Thể tích","cm³",512]],s:"Diện tích 1 mặt: 384 : 6 = 64 (cm²)<br>Vì 64 = 8 × 8 nên cạnh dài 8 cm<br>Thể tích: 8 × 8 × 8 = 512 (cm³)"},
+{t:"Người ta làm một thùng tôn hình lập phương có nắp, cạnh 1,8 m. Người ta sơn 4 mặt xung quanh và nắp. Hỏi cần bao nhiêu ki-lô-gam sơn, biết sơn 1 m² cần 0,65 kg sơn?",p:[["Khối lượng sơn","kg",10.53]],s:"Sxq: 1,8 × 1,8 × 4 = 12,96 (m²)<br>Diện tích nắp: 1,8 × 1,8 = 3,24 (m²)<br>Diện tích cần sơn: 12,96 + 3,24 = 16,2 (m²)<br>Khối lượng sơn: 16,2 × 0,65 = 10,53 (kg)"},
+{t:"Một bể nước hình lập phương (không nắp) có cạnh 0,6 m. a) Tính diện tích toàn phần của bể (không tính nắp). b) Bể đang chứa nước đến 2/3 bể. Hỏi phải đổ thêm bao nhiêu lít nước thì đầy bể?",p:[["a) Diện tích toàn phần","m²",1.8],["b) Lượng nước đổ thêm","lít",72]],s:"a) Bể không nắp có 5 mặt: 0,6 × 0,6 × 5 = 1,8 (m²)<br>b) Thể tích bể: 0,6 × 0,6 × 0,6 = 0,216 (m³) = 216 lít<br>Nước đang có: 216 × 2/3 = 144 (lít)<br>Cần đổ thêm: 216 − 144 = 72 (lít)"}
+];
+var done={};
+/* ===== Lịch sử (localStorage) – ghi ngay khi nộp từng câu, đọc bởi history.html ===== */
+var HKEY="quizhinhhoc5_history_v1";
+function addHist(topic,score,total,wrong){try{var h=JSON.parse(localStorage.getItem(HKEY)||"[]");h.unshift({ts:Date.now(),subject:"Hình học Toán 5",topic:topic,score:score,total:total,wrong:wrong||[]});if(h.length>300)h=h.slice(0,300);localStorage.setItem(HKEY,JSON.stringify(h))}catch(e){}}
+function stripTags(s){return String(s).replace(/<[^>]*>/g,"")}
+function correctText(q){return q.p.map(function(p){return(q.p.length>1?p[0]+": ":"")+String(p[2]).replace(".",",")+" "+p[1]}).join("; ")}
+function num(s){s=String(s).replace(/\s/g,"");if(!s)return[];var a=parseFloat(s.replace(",","."));var b=parseFloat(s.replace(/[.,]/g,""));return[a,b]}
+function ok(v,ans){return num(v).some(function(x){return !isNaN(x)&&Math.abs(x-ans)<=Math.max(1e-6,Math.abs(ans)*1e-6)})}
+var fig='<svg viewBox="0 0 100 100"><rect x="2" y="2" width="96" height="96" fill="#d946ef"/><circle cx="50" cy="50" r="48" fill="#fff"/></svg>';
+function render(){
+ var h="";
+ Q.forEach(function(q,i){
+  h+='<div class="q" id="q'+i+'"><h4>Câu '+(i+1)+'</h4><div>'+q.t+'</div>'+(q.fig?fig:"");
+  q.p.forEach(function(p,j){h+='<div class="part" id="pt'+i+'_'+j+'"><label>'+p[0]+'</label><input id="in'+i+'_'+j+'" inputmode="decimal" autocomplete="off" placeholder="Đáp án"><span class="u">'+p[1]+'</span></div>'});
+  h+='<div class="fb" id="fb'+i+'"></div><div><button class="btn" onclick="sub('+i+')" id="sb'+i+'">Nộp bài</button><button class="btn g" onclick="redo('+i+')" id="rd'+i+'" hidden>Làm lại</button></div>';
+  h+='<div class="sol" id="sol'+i+'"><b>Bài giải chi tiết</b>'+q.s+'<div class="note" style="margin-top:6px">Đáp số: '+q.p.map(function(p){return p[0]+": "+String(p[2]).replace(".",",")+" "+p[1]}).join("; ")+'</div></div></div>';
+ });
+ document.getElementById("qs").innerHTML=h;upd();
+}
+function sub(i){
+ var q=Q[i],all=true,n=0;
+ var filled=q.p.every(function(p,j){return document.getElementById("in"+i+"_"+j).value.trim()!==""});
+ if(!filled){var f=document.getElementById("fb"+i);f.className="fb bad";f.textContent="Hãy nhập đủ đáp án trước khi nộp.";return}
+ q.p.forEach(function(p,j){
+  var inp=document.getElementById("in"+i+"_"+j),c=ok(inp.value,p[2]);
+  inp.disabled=true;document.getElementById("pt"+i+"_"+j).className="part "+(c?"ok":"bad");
+  if(c)n++;else all=false;
+ });
+ var f=document.getElementById("fb"+i);
+ f.className="fb "+(all?"ok":"bad");
+ f.textContent=all?"✅ Chính xác!":"❌ Chưa đúng ("+n+"/"+q.p.length+" ý đúng). Xem bài giải bên dưới.";
+ document.getElementById("q"+i).className="q "+(all?"ok":"bad");
+ document.getElementById("sol"+i).className="sol show";
+ document.getElementById("sb"+i).hidden=true;document.getElementById("rd"+i).hidden=false;
+ done[i]=all;
+ var yours=q.p.map(function(p,j){var v=document.getElementById("in"+i+"_"+j).value.trim();return(q.p.length>1?p[0]+": ":"")+v}).join("; ");
+ addHist("Câu "+(i+1),all?1:0,1,all?[]:[{q:"Câu "+(i+1)+". "+stripTags(q.t),your:yours,correct:correctText(q)}]);
+ upd();
+}
+function redo(i){
+ Q[i].p.forEach(function(p,j){var inp=document.getElementById("in"+i+"_"+j);inp.disabled=false;inp.value="";document.getElementById("pt"+i+"_"+j).className="part"});
+ document.getElementById("fb"+i).textContent="";document.getElementById("fb"+i).className="fb";
+ document.getElementById("q"+i).className="q";document.getElementById("sol"+i).className="sol";
+ document.getElementById("sb"+i).hidden=false;document.getElementById("rd"+i).hidden=true;
+ delete done[i];upd();
+}
+function upd(){
+ var k=Object.keys(done),c=k.filter(function(x){return done[x]}).length;
+ document.getElementById("score").textContent="Đã nộp: "+k.length+"/"+Q.length+" câu • Đúng hoàn toàn: "+c;
+}
+function tab(n){
+ document.getElementById("p1").hidden=n!=1;document.getElementById("p2").hidden=n!=2;
+ document.getElementById("t1").className=n==1?"on":"";document.getElementById("t2").className=n==2?"on":"";
+ window.scrollTo(0,0);
+}
+document.getElementById("t1").onclick=function(){tab(1)};
+document.getElementById("t2").onclick=function(){tab(2)};
+render();
+</script>
+</body>
+</html>
