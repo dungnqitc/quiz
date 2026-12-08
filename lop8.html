@@ -28,6 +28,40 @@ h1{font-size:1.6rem;line-height:1.25;margin:8px 0 4px;font-weight:800}
 .cardlink b{display:block;font-size:1.2rem;margin-bottom:4px}
 .cardlink span{color:var(--mute);font-size:.9rem}
 @media (prefers-reduced-motion:reduce){.cardlink:hover{transform:none}}
+.notice{display:block;text-decoration:none;color:inherit;margin:0 0 22px;background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:14px 16px;box-shadow:6px 6px 0 #c0392b}
+.notice:hover{transform:translate(-1px,-1px)}
+.notice .nt{font-weight:800;color:#c0392b;margin-bottom:6px}
+.notice .nb{font-size:.92rem}
+.notice .nm{color:var(--mute);font-size:.85rem;margin-top:8px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .notice{box-shadow:6px 6px 0 #ff8a7d}:root:not([data-theme="light"]) .notice .nt{color:#ff8a7d}}
+:root[data-theme="dark"] .notice{box-shadow:6px 6px 0 #ff8a7d}:root[data-theme="dark"] .notice .nt{color:#ff8a7d}
+@media (prefers-reduced-motion:reduce){.notice:hover{transform:none}}
+.cardlink.featured{margin:0 0 22px;box-shadow:6px 6px 0 #e6a700;padding-right:64px}
+.cardlink.featured .star{position:absolute;top:-14px;right:-10px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;line-height:1;background:#ffe27a;border:2px solid var(--ink);border-radius:50%;box-shadow:3px 3px 0 var(--ink);color:inherit;animation:starpulse 1.8s ease-in-out infinite}
+@keyframes starpulse{0%,100%{transform:scale(1) rotate(-8deg)}50%{transform:scale(1.15) rotate(8deg)}}
+@media (prefers-reduced-motion:reduce){.cardlink.featured .star{animation:none}}
+.pop{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(15,29,39,.55)}
+.pop[hidden]{display:none}
+.popbox{position:relative;width:100%;max-width:420px;background:var(--card);border:2px solid var(--ink);border-radius:18px;padding:22px 20px 18px;box-shadow:8px 8px 0 #c0392b;text-align:center}
+.popbox .pic{font-size:2.2rem;line-height:1}
+.popbox h2{font-size:1.15rem;margin:6px 0 2px;font-weight:800;color:#c0392b}
+.popbox .when{font-weight:700;margin:0 0 8px}
+.popbox .plist{list-style:none;margin:6px 0 4px;padding:0;display:flex;flex-direction:column;gap:8px;text-align:left}
+.popbox .plist li{border:2px solid var(--line);border-radius:12px;padding:8px 12px}
+.popbox .plist li.nx{border-color:#c0392b;box-shadow:3px 3px 0 #c0392b}
+.popbox .plist li.dn{opacity:.55}
+.popbox .plist .sj{font-weight:800;font-size:1.1rem;line-height:1.3}
+.popbox .plist .tg{display:inline-block;margin-left:6px;padding:0 8px;border-radius:99px;background:#c0392b;color:#fff;font-size:.7rem;font-weight:700;vertical-align:middle}
+.popbox .plist li.dn .tg{background:var(--mute)}
+.popbox .plist .dt{color:var(--mute);font-size:.88rem}
+:root[data-theme="dark"] .popbox .plist li.nx{border-color:#ff8a7d;box-shadow:3px 3px 0 #ff8a7d}
+:root[data-theme="dark"] .popbox .plist .tg{background:#ff8a7d;color:#1b2a41}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .popbox .plist li.nx{border-color:#ff8a7d;box-shadow:3px 3px 0 #ff8a7d}:root:not([data-theme="light"]) .popbox .plist .tg{background:#ff8a7d;color:#1b2a41}}
+.popbox .cd{display:inline-block;margin:10px 0 4px;padding:3px 14px;border-radius:99px;background:#c0392b;color:#fff;font-weight:800;font-size:.95rem}
+.popbox .btn{margin-top:12px;padding:9px 22px;border:2px solid var(--ink);border-radius:10px;background:var(--acc8);color:#fff;font:700 .95rem "Be Vietnam Pro",system-ui,sans-serif;cursor:pointer}
+.popbox .more{display:block;margin-top:10px;color:var(--acc8);font-weight:700;font-size:.88rem}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .popbox{box-shadow:8px 8px 0 #ff8a7d}:root:not([data-theme="light"]) .popbox h2{color:#ff8a7d}:root:not([data-theme="light"]) .popbox .cd{background:#ff8a7d;color:#1b2a41}}
+:root[data-theme="dark"] .popbox{box-shadow:8px 8px 0 #ff8a7d}:root[data-theme="dark"] .popbox h2{color:#ff8a7d}:root[data-theme="dark"] .popbox .cd{background:#ff8a7d;color:#1b2a41}
 .cardlink{position:relative}
 .cardlink.done{opacity:.62}
 .examdone{position:absolute;top:10px;right:10px;background:var(--ok,#1a8f4c);color:#fff;font-size:.72rem;font-weight:700;padding:3px 10px;border-radius:99px}
@@ -39,6 +73,22 @@ h1{font-size:1.6rem;line-height:1.25;margin:8px 0 4px;font-weight:800}
 <a class="back" href="index.html">← Về trang chính</a>
 <h1>📗 Lớp 8</h1>
 <p class="sub">Chọn một bộ đề Lớp 8 để bắt đầu nhé!</p>
+<a class="notice" href="lich-kiem-tra-cuoi-hk1-lop8.html">
+<div class="nt">📣 Thông báo: Lịch kiểm tra cuối HK I – Lớp 8</div>
+<div class="nb">
+<div><b>Thứ 2 (21/12):</b> Ngữ văn 13h00 · Tiếng Anh 15h00</div>
+<div><b>Thứ 3 (22/12):</b> Tin học 13h10 · GDCD 14h50</div>
+<div><b>Thứ 4 (23/12):</b> Lịch sử – Địa lí 13h00</div>
+<div><b>Thứ 5 (24/12):</b> KHTN 14h50</div>
+<div><b>Thứ 6 (25/12):</b> Toán 13h10 · Công nghệ 15h00</div>
+</div>
+<div class="nm">Thi buổi chiều, có mặt trước giờ giao đề. Bấm để xem chi tiết →</div>
+</a>
+<a class="cardlink featured" href="on-tap-de-cuong-hk1-lop8.html">
+<span class="star" aria-hidden="true">⭐</span>
+<b>Ôn tập đề cương Học Kỳ 1</b>
+<span>Đề cương ôn thi cuối học kỳ I: Ngữ văn, Tiếng Anh, Lịch sử - Địa lí và GDCD. Bấm để chọn môn ôn tập.</span>
+</a>
 <div class="list">
 <h3 class="secttl">SGK</h3>
 <a class="cardlink c8" href="quiz-lop8.html">
@@ -60,5 +110,64 @@ h1{font-size:1.6rem;line-height:1.25;margin:8px 0 4px;font-weight:800}
 </div>
 <p style="text-align:center;color:var(--mute);font-size:.85rem;margin-top:24px">© Copyright@kira</p>
 </main>
+<div class="pop" id="examPop" hidden>
+<div class="popbox" role="dialog" aria-modal="true" aria-labelledby="popTitle">
+<div class="pic" aria-hidden="true">⏰</div>
+<h2 id="popTitle">Sắp đến giờ kiểm tra!</h2>
+<p class="when" id="popWhen"></p>
+<ul class="plist" id="popList"></ul>
+<div class="cd" id="popCd"></div>
+<a class="more" href="on-tap-de-cuong-hk1-lop8.html">Ôn tập đề cương →</a>
+<button class="btn" id="popOk" type="button">Đã hiểu</button>
+</div>
+</div>
+<script>
+/* Lịch kiểm tra cuối HK I – Lớp 8: [ngày, tháng, năm, môn, giờ giao đề, giờ bắt đầu, giờ kết thúc, thời lượng] */
+var EXAMS=[
+[21,12,2026,"Ngữ văn","12h55","13:00","14:30","90 phút"],
+[21,12,2026,"Tiếng Anh","14h55","15:00","16:00","60 phút"],
+[22,12,2026,"Tin học","13h05","13:10","13:55","45 phút"],
+[22,12,2026,"GDCD","14h45","14:50","15:35","45 phút"],
+[23,12,2026,"Lịch sử – Địa lí","12h55","13:00","14:00","60 phút"],
+[24,12,2026,"KHTN","14h45","14:50","15:50","60 phút"],
+[25,12,2026,"Toán","13h05","13:10","14:40","90 phút"],
+[25,12,2026,"Công nghệ","14h55","15:00","15:45","45 phút"]
+];
+(function(){
+ var DOW=["Chủ nhật","Thứ 2","Thứ 3","Thứ 4","Thứ 5","Thứ 6","Thứ 7"];
+ function at(e,t){var p=t.split(":");return new Date(e[2],e[1]-1,e[0],+p[0],+p[1],0)}
+ var now=new Date(),next=null,i;
+ for(i=0;i<EXAMS.length;i++){if(at(EXAMS[i],EXAMS[i][6])>now){next=EXAMS[i];break}}
+ if(!next)return;
+ var start=at(next,next[5]),pop=document.getElementById("examPop"),lastFocus=document.activeElement;
+ var today=new Date(now.getFullYear(),now.getMonth(),now.getDate()),day=new Date(next[2],next[1]-1,next[0]);
+ var diff=Math.round((day-today)/86400000),d=DOW[day.getDay()]+", "+next[0]+"/"+next[1]+"/"+next[2];
+ var cd;
+ if(now>=start)cd="Đang diễn ra";
+ else if(diff===0){var m=Math.max(1,Math.round((start-now)/60000));cd="Hôm nay · còn "+(m>=60?Math.floor(m/60)+" giờ"+(m%60?" "+m%60+" phút":""):m+" phút")}
+ else if(diff===1)cd="Ngày mai";
+ else cd="Còn "+diff+" ngày";
+ document.getElementById("popWhen").textContent=d;
+ var ul=document.getElementById("popList");ul.innerHTML="";
+ EXAMS.forEach(function(e){
+  if(e[0]!==next[0]||e[1]!==next[1]||e[2]!==next[2])return;
+  var li=document.createElement("li"),isNext=(e===next),over=at(e,e[6])<=now,tag="";
+  if(isNext)tag=now>=at(e,e[5])?"Đang thi":"Môn sắp tới";else if(over)tag="Đã thi";
+  li.className=isNext?"nx":over?"dn":"";
+  var sj=document.createElement("div");sj.className="sj";sj.textContent="Môn "+e[3];
+  if(tag){var t=document.createElement("span");t.className="tg";t.textContent=tag;sj.appendChild(t)}
+  var dt=document.createElement("div");dt.className="dt";
+  dt.textContent="Giao đề "+e[4]+" · Làm bài "+e[5].replace(":","h")+" – "+e[6].replace(":","h")+" ("+e[7]+")";
+  li.appendChild(sj);li.appendChild(dt);ul.appendChild(li);
+ });
+ document.getElementById("popCd").textContent=cd;
+ function close(){pop.hidden=true;document.removeEventListener("keydown",onKey);if(lastFocus&&lastFocus.focus)lastFocus.focus()}
+ function onKey(ev){if(ev.key==="Escape")close()}
+ document.getElementById("popOk").onclick=close;
+ pop.onclick=function(ev){if(ev.target===pop)close()};
+ document.addEventListener("keydown",onKey);
+ pop.hidden=false;document.getElementById("popOk").focus();
+})();
+</script>
 </body>
 </html>
