@@ -30,6 +30,11 @@ h1{font-size:1.6rem;line-height:1.25;margin:8px 0 4px;font-weight:800}
 .cardlink b{display:block;font-size:1.2rem;margin-bottom:4px}
 .cardlink span{color:var(--mute);font-size:.9rem}
 @media (prefers-reduced-motion:reduce){.cardlink:hover{transform:none}}
+.cardlink{position:relative}
+.cardlink.featured{margin:0 0 22px;box-shadow:6px 6px 0 #e6a700;padding-right:64px}
+.cardlink.featured .star{position:absolute;top:-14px;right:-10px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;line-height:1;background:#ffe27a;border:2px solid var(--ink);border-radius:50%;box-shadow:3px 3px 0 var(--ink);color:inherit;animation:starpulse 1.8s ease-in-out infinite}
+@keyframes starpulse{0%,100%{transform:scale(1) rotate(-8deg)}50%{transform:scale(1.15) rotate(8deg)}}
+@media (prefers-reduced-motion:reduce){.cardlink.featured .star{animation:none}}
 .refcols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:6px}
 .refcol{display:flex;flex-direction:column;gap:14px}
 @media (max-width:640px){.refcols{grid-template-columns:1fr}}
@@ -40,6 +45,11 @@ h1{font-size:1.6rem;line-height:1.25;margin:8px 0 4px;font-weight:800}
 <a class="back" href="index.html">← Về trang chính</a>
 <h1>📘 Lớp 5</h1>
 <p class="sub">Chọn một bộ đề Lớp 5 để bắt đầu nhé!</p>
+<a class="cardlink featured" href="on-tap-de-cuong-hk1-lop5.html">
+<span class="star" aria-hidden="true">⭐</span>
+<b>Ôn tập đề cương học kỳ I</b>
+<span>Đề cương ôn thi cuối học kỳ I: Toán 5 với trắc nghiệm có lời giải và tự luận làm trực tiếp. Bấm để chọn môn ôn tập.</span>
+</a>
 <div class="list">
 <h3 class="secttl">SGK</h3>
 <a class="cardlink c5" href="quiz-lop5.html">
