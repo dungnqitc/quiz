@@ -53,11 +53,13 @@ h1{font-size:1.6rem;line-height:1.25;margin:8px 0 4px;font-weight:800}
 .exam .subj .nm{font-weight:700}
 .exam .subj .det{color:var(--mute);font-size:.9rem}
 .exam .note{color:var(--mute);font-size:.82rem;font-style:italic;margin-top:8px}
-.notice{display:block;text-decoration:none;color:inherit;margin:0 0 22px;background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:14px 16px;box-shadow:6px 6px 0 var(--actx)}
+.notices{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin:0 0 22px;align-items:stretch}
+@media (max-width:860px){.notices{grid-template-columns:1fr}}
+.notice{display:flex;flex-direction:column;text-decoration:none;color:inherit;margin:0;background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:14px 16px;box-shadow:6px 6px 0 var(--actx)}
 .notice:hover{transform:translate(-1px,-1px)}
 .notice .nt{font-weight:800;color:var(--actx);margin-bottom:6px}
 .notice .nb{font-size:.92rem}
-.notice .nm{color:var(--mute);font-size:.85rem;margin-top:8px}
+.notice .nm{color:var(--mute);font-size:.85rem;margin-top:auto;padding-top:8px}
 @media (prefers-reduced-motion:reduce){.notice:hover{transform:none}}
 .next{margin:0 0 20px;background:var(--card);border:2px solid var(--actx);border-radius:14px;padding:14px 16px;box-shadow:5px 5px 0 var(--actx);display:flex;gap:12px;align-items:flex-start}
 .next .ic{font-size:1.5rem;line-height:1.2}
@@ -70,8 +72,20 @@ h1{font-size:1.6rem;line-height:1.25;margin:8px 0 4px;font-weight:800}
 <main>
 <h1>🌟 Cùng học vui nào các con! 🌟</h1>
 <p class="sub">Mỗi ngày luyện một chút, giỏi lên từng chút. Chọn một bộ đề và bắt đầu khám phá nhé — sai cũng không sao, quan trọng là mình đã cố gắng! 💪</p>
+<div class="notices">
+<a class="notice" href="lich-kiem-tra-cuoi-hk1-lop5.html">
+<div class="nt">📣 Lịch kiểm tra cuối kì – Lớp 5 (21–31/12)</div>
+<div class="nb">
+<div><b>21–25/12:</b> Tin học (trên máy tính)</div>
+<div><b>Thứ 2 (28/12):</b> Tiếng Anh · Tiết 3</div>
+<div><b>Thứ 3 (29/12):</b> Công nghệ · Tiết 1</div>
+<div><b>Thứ 4 (30/12):</b> Khoa học · Tiết 1</div>
+<div><b>Thứ 5 (31/12):</b> Lịch sử và Địa lí · Tiết 1</div>
+</div>
+<div class="nm">Toán và Tiếng Việt chưa có lịch, hỏi giáo viên chủ nhiệm. Bấm để xem chi tiết →</div>
+</a>
 <a class="notice" href="lich-kiem-tra-cuoi-hk1-lop8.html">
-<div class="nt">📣 Thông báo: Lịch kiểm tra cuối HK I – Lớp 8 (21–25/12/2026)</div>
+<div class="nt">📣 Lịch kiểm tra cuối HK I – Lớp 8 (21–25/12)</div>
 <div class="nb">
 <div><b>Thứ 2 (21/12):</b> Ngữ văn 13h00 · Tiếng Anh 15h00</div>
 <div><b>Thứ 3 (22/12):</b> Tin học 13h10 · GDCD 14h50</div>
@@ -81,6 +95,7 @@ h1{font-size:1.6rem;line-height:1.25;margin:8px 0 4px;font-weight:800}
 </div>
 <div class="nm">Thi buổi chiều, có mặt trước giờ giao đề. Bấm để xem chi tiết →</div>
 </a>
+</div>
 <div class="cols">
 <a class="col box5" href="lop5.html">
 <h2>📘 Lớp 5</h2>
