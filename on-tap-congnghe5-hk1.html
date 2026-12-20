@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Đề cương ôn tập Công nghệ 5 – Học kỳ I</title>
+<meta name="description" content="Ôn tập Công nghệ lớp 5 học kỳ I: vai trò công nghệ, nhà sáng chế, thiết kế sản phẩm và sử dụng điện thoại.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap">
+<style>
+:root{--ink:#1b2a41;--paper:#fbfdff;--line:#d3e6f3;--card:#fff;--acc:#0b8f8c;--onacc:#fff;--soft:#e6f5f4;--ok:#1a8f4c;--okb:#e3f6ea;--bad:#c9372c;--badb:#fdeae8;--mute:#5b6b7f;--warn:#78350f;--warnbg:#fef3c7;--warnline:#f59e0b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#e6eef5;--paper:#0f1d27;--line:#1c3342;--card:#162735;--acc:#4fd1c5;--onacc:#0f1d27;--soft:#143236;--ok:#5fd68a;--okb:#13301f;--bad:#ff8a80;--badb:#3a1a18;--mute:#9fb2c4;--warn:#f9df9c;--warnbg:#3b321a;--warnline:#806b2a}}
+:root[data-theme="dark"]{--ink:#e6eef5;--paper:#0f1d27;--line:#1c3342;--card:#162735;--acc:#4fd1c5;--onacc:#0f1d27;--soft:#143236;--ok:#5fd68a;--okb:#13301f;--bad:#ff8a80;--badb:#3a1a18;--mute:#9fb2c4;--warn:#f9df9c;--warnbg:#3b321a;--warnline:#806b2a}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;font:16px/1.6 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background-color:var(--paper);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:24px 24px}
+main{max-width:860px;margin:0 auto;padding:28px 16px 24px}
+.back{display:inline-block;margin-bottom:14px;color:var(--acc);font-weight:700;text-decoration:none}
+.back:hover{text-decoration:underline}
+h1{font-size:1.6rem;line-height:1.25;margin:8px 0 4px;font-weight:800}
+.sub{color:var(--mute);margin:0 0 18px;font-size:.95rem}
+h2{font-size:1.25rem;font-weight:800;color:var(--acc);border-bottom:3px solid var(--acc);padding-bottom:4px;margin:28px 0 12px}
+#nav{display:flex;gap:10px;margin:0 0 6px;position:sticky;top:env(safe-area-inset-top,0px);z-index:6;background:var(--paper);padding:8px 0 10px;overflow-x:auto}
+#nav button{flex:0 0 auto;padding:9px 14px;border:2px solid var(--ink);background:var(--card);color:var(--ink);border-radius:12px;font:700 .95rem "Be Vietnam Pro",system-ui,sans-serif;cursor:pointer}
+#nav button.on{background:var(--acc);color:var(--onacc);box-shadow:4px 4px 0 var(--ink)}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:14px 16px;margin:0 0 18px;box-shadow:5px 5px 0 var(--acc)}
+.q{font-weight:700;margin:0 0 8px}
+.o{display:block;width:100%;text-align:left;border:2px solid var(--ink);background:var(--paper);color:var(--ink);padding:9px 12px;border-radius:10px;margin:7px 0;font:inherit;cursor:pointer}
+.o:hover:not(:disabled){border-color:var(--acc)}
+.o.chosen{background:var(--soft);border-color:var(--acc)}
+.o.ok{background:var(--okb);border-color:var(--ok);color:var(--ok);font-weight:700}
+.o.no{background:var(--badb);border-color:var(--bad);color:var(--bad)}
+.o:disabled{cursor:default;opacity:1}
+.card details summary{cursor:pointer;font-weight:700;color:var(--acc)}
+details .a{margin-top:8px;white-space:pre-line;color:var(--ink)}
+.banner,.warn{background:var(--warnbg);color:var(--warn);border:2px solid var(--warnline);border-radius:10px;padding:8px 12px;margin:8px 0 14px;font-size:.92rem}
+.warn{margin:0 0 10px}
+textarea{width:100%;min-height:90px;border:2px solid var(--ink);border-radius:10px;padding:8px 10px;background:var(--paper);color:var(--ink);font:inherit;resize:vertical}
+.chk{margin-top:8px;border:2px solid var(--ink);background:var(--acc);color:var(--onacc);border-radius:10px;padding:7px 14px;font:700 .92rem "Be Vietnam Pro",system-ui,sans-serif;cursor:pointer}
+.res{margin-top:8px}.res div{margin:2px 0}
+.score{position:sticky;bottom:calc(8px + env(safe-area-inset-bottom,0px));background:var(--card);border:2px solid var(--ink);border-radius:12px;padding:8px 12px;margin:8px 0 16px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:700;z-index:5}
+.histStatus{font-size:.76rem;color:var(--mute);font-weight:500}
+.score button{border:2px solid var(--ink);background:var(--card);color:var(--ink);border-radius:10px;padding:6px 12px;font:700 .9rem "Be Vietnam Pro",system-ui,sans-serif;cursor:pointer}
+button:focus-visible,a:focus-visible,summary:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (max-width:480px){.score{flex-wrap:wrap}.histStatus{flex-basis:100%;order:3}}
+@media print{.score,#nav,.back{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="on-tap-de-cuong-hk1-lop5.html">← Về Đề cương HK1</a>
+<h1>⚙️ Đề cương ôn tập Công nghệ 5 – Học kỳ I</h1>
+<p class="sub">5 chủ đề · Trắc nghiệm, câu ghi nhớ và tự luận có đáp án/gợi ý đối chiếu</p>
+<div class="banner">⚠️ <b>Lưu ý:</b> Một số đáp án trắc nghiệm trong đề cương gốc (dấu khoanh tay) có thể chưa chính xác. Những câu có thể sai được đánh dấu ⚠️ bên dưới — hãy hỏi lại cô giáo để chắc chắn.</div>
+<nav id="nav"></nav>
+<div class="score"><span id="sc">Điểm: 0/0</span><span class="histStatus" id="histStatus" aria-live="polite"></span><button id="rs">Làm lại</button></div>
+<div id="out"></div>
+</main>
+<script>
+const L=[
+{t:"Bài 1: Vai trò của công nghệ",
+m:[
+["Sản phẩm nào có vai trò cải thiện môi trường?",["Ti vi","Máy cấy","Máy hút bụi","Ti vi, máy cấy, máy hút bụi"],2],
+["Lạm dụng máy tính cầm tay trong học toán thể hiện mặt trái nào?",["Lệ thuộc vào sản phẩm công nghệ","Mất an toàn thông tin","Ô nhiễm môi trường","Ảnh hưởng đến sức khỏe"],0],
+["Nội dung nào KHÔNG đúng khi nói về vai trò của sản phẩm công nghệ?",["Góp phần mang lại sự tiện nghi, đáp ứng các nhu cầu đa dạng của con người","Năng suất lao động được nâng cao","Giúp xử lí các vấn đề môi trường, tạo ra môi trường sống trong lành","Lưu giữ và phát triển nét văn hóa riêng của mỗi quốc gia, dân tộc"],1],
+["Đâu KHÔNG phải là mặt trái của sản phẩm công nghệ?",["Lệ thuộc vào sản phẩm công nghệ","Ảnh hưởng đến sức khỏe","Tạo ra môi trường sống trong lành, thuận tiện cho con người","Mất an toàn thông tin"],2],
+["Xe đạp có vai trò gì trong đời sống con người?",["Giúp rèn luyện sức khỏe, sự linh hoạt và góp phần bảo vệ môi trường","Giải quyết tắc nghẽn giao thông vì có diện tích lưu thông nhỏ hơn ô tô","Đảm bảo sức khỏe, tránh tai hại do ô nhiễm môi trường","Thể hiện nét đẹp văn hóa của người Việt Nam"],0],
+["Mặt trái của việc sử dụng máy tính là:",["Lệ thuộc vào sản phẩm công nghệ","Ảnh hưởng đến sức khỏe","Hạn chế giao tiếp trực tiếp của con người","Mất an toàn thông tin"],0],
+["Mặt trái của việc sử dụng điện thoại thông minh là:",["Đảm bảo an toàn thông tin","Tiêu tốn dung lượng pin","Hạn chế giao tiếp trực tiếp của con người","Giảm năng suất lao động"],2],
+["Mặt trái của công nghệ sản xuất giấy ảnh hưởng thế nào đến môi trường và con người?",["Nước thải chưa xử lí xả ra sông, hồ","Quá trình cắt nhỏ, làm sạch nguyên liệu tre, nứa, gỗ gây ảnh hưởng đến môi trường sống","Máy móc tạo ra nhiều tiếng ồn","Hoạt động sản xuất liên tục ảnh hưởng đến sức khỏe"],1]
+],
+o:[],
+e:[
+["Kể tên một số sản phẩm công nghệ dùng trong gia đình, nhà trường. Nêu vai trò của sản phẩm công nghệ.","Sản phẩm: quạt, ti vi, tủ lạnh, xe đạp, điều hòa, bóng đèn...\nVai trò:\n- Giúp tăng năng suất lao động\n- Cải thiện môi trường\n- Đáp ứng nhu cầu đi lại, ăn ở, giải trí của con người\n- Hạn chế sự phát thải của hiệu ứng nhà kính\n- Giảm bớt gánh nặng về kinh tế trong sử dụng điện"],
+["Nêu mặt trái khi sử dụng sản phẩm công nghệ.","- Lệ thuộc vào sản phẩm công nghệ\n- Hạn chế giao tiếp trực tiếp của con người\n- Mất an toàn thông tin\n- Ảnh hưởng đến sức khỏe\n- Tạo rác thải từ sản phẩm công nghệ\n- Tạo thông tin sai lệch và tin tức giả mạo…"]
+]},
+{t:"Bài 2: Nhà sáng chế",
+m:[
+["Sáng chế góp phần tạo ra:",["Sản phẩm mới, cải tiến sản phẩm, thúc đẩy sự phát triển của công nghệ","Những vật dụng sinh hoạt hằng ngày","Phương tiện đi lại cho con người","Máy móc, phục vụ cho đời sống con người"],0],
+["Các Ben với sáng chế công nghệ nào?",["Động cơ hơi nước","Ô tô","Điện thoại","Bóng đèn sợi đốt"],1],
+["Điện thoại được sáng chế vào năm nào?",["1867","1876","1786","1678"],1],
+["Ai là người có công cải tiến động cơ hơi nước?",["Giêm Oát","En-ni-ốt Giéc-lít","Giôn Mau-li","A-lếch-xan-đơ Gra-ham Beo"],0],
+["Năm 1946 sáng chế ra?",["Động cơ điện","Máy tính điện tử","Điện thoại","Động cơ hơi nước"],1],
+["Giêm Oát được cấp bằng sáng chế cho động cơ hơi nước vào năm nào?",["1782","1783","1784","1785"],2],
+["Tô-mát Ê-đi-xơn là:",["Một nhà sáng chế người Xcốt-len","Một nhà phát minh, nhà sáng chế nổi tiếng người Mỹ","Một kĩ sư cơ khí người Đức","Một nhà phát minh, nhà sáng chế người Xcốt-len"],1],
+["Ô tô của Các Ben được hoàn thiện và cấp bằng sáng chế khi nào?",["Đầu năm 1885","Đầu năm 1886","Đầu năm 1887","Đầu năm 1888"],1],
+["Nội dung nào ĐÚNG khi nói về A-lếch-xan-đơ Gra-ham Beo?",["Là một nhà phát minh người Mỹ","Năm 1875, chế tạo máy truyền vài tin điện báo qua một đường dây","Năm 1876, được cấp bằng sáng chế cho chiếc điện thoại của mình","Năm 1977, nghiên cứu và cải tiến máy truyền tiếng nói qua đường dây"],2],
+["Đâu KHÔNG phải là đức tính cần có của nhà sáng chế?",["Kiên trì","Tò mò khoa học","Không ngại thất bại","Dịu dàng"],3]
+],
+o:[
+["Câu 11. Nối nhà sáng chế với sáng chế","Giêm Oát → Động cơ hơi nước\nCác Ben → Ô tô\nA-lếch-xan-đơ (Gra-ham Beo) → Điện thoại\nTô-mát Ê-đi-xơn → Bóng đèn sợi đốt"],
+["Câu 12. Hoàn thiện bảng thời gian – phát minh/nhà sáng chế","1784: Động cơ hơi nước / Giêm Oát\n1876: Điện thoại / A-lếch-xan-đơ Gra-ham Beo\n1879: Bóng đèn điện / Tô-mát Ê-đi-xơn\n1886: Ô tô / Các Ben"]
+],
+e:[
+["Kể tên một số đức tính cần có để trở thành nhà sáng chế.","Ham tìm tòi, học hỏi, tò mò khoa học, chịu khó quan sát, có sự kiên trì, nhẫn nại, không ngại khó khăn vất vả, không sợ thất bại..."]
+]},
+{t:"Bài 3: Tìm hiểu thiết kế",
+m:[
+["Bước nào là bước quan trọng nhất trong thiết kế?",["Chọn màu sắc phù hợp","Tính toán chi phí","Lên ý tưởng thiết kế","Lựa chọn dụng cụ"],2],
+["Thiết kế là quá trình sáng tạo:",["Để tạo ra sản phẩm đáp ứng tốt hơn nhu cầu của con người","Để tạo ra sản phẩm đẹp đẽ, hoàn hảo nhất","Để tạo ra sản phẩm độc đáo, khác lạ","Để tạo ra sản phẩm mang giá trị lớn"],0]
+],
+o:[
+["Câu 3. Điền từ vào chỗ trống","Muốn tạo ra [sản phẩm công nghệ] cần phải bắt đầu từ việc [thiết kế] sản phẩm. Thiết kế là quá trình [sáng tạo] để tạo ra sản phẩm đáp ứng tốt hơn nhu cầu của [con người]."],
+["Câu 4. Điền Đ (đúng) / S (sai)","S – Con người sử dụng sản phẩm trước khi thiết kế sản phẩm.\nĐ – Thiết kế là hoạt động đầu tiên mà con người làm để tạo ra sản phẩm công nghệ.\nĐ – Người thiết kế cần có sự sáng tạo để tạo ra những sản phẩm khác nhau.\nS – Sau khi vẽ phác thảo sản phẩm, có thể sản xuất hàng loạt sản phẩm.\nĐ – Để thiết kế sản phẩm, cần thực hiện 4 bước chính."]
+],
+e:[
+["Để thiết kế một sản phẩm, em cần thực hiện mấy bước chính? Đó là những bước nào?","Cần 4 bước:\n- Hình thành ý tưởng về sản phẩm.\n- Vẽ phác thảo sản phẩm và lựa chọn vật liệu, dụng cụ.\n- Làm sản phẩm mẫu.\n- Đánh giá và hoàn thiện sản phẩm."]
+]},
+{t:"Bài 4: Thiết kế sản phẩm",
+m:[
+["Yêu cầu sản phẩm để làm đồng hồ đồ chơi đeo tay là:",["Đúng hình dạng, chắc chắn, thẩm mĩ","Đúng hình dạng, cứng cáp, cổ hủ","Nhiều màu sắc, lòe loẹt, cầu kì","Đơn giản, tinh tế, đắt tiền"],0],
+["Bước đầu tiên để làm đồng hồ đồ chơi đeo tay là:",["Làm mặt số","Làm bộ kim đồng hồ","Làm dây đeo","Làm núm vặn"],0],
+["Bước cuối cùng để làm đồng hồ đồ chơi đeo tay là:",["Làm quai đeo và núm vặn","Làm bộ kim đồng hồ","Gắn các bộ phận để hoàn thiện đồng hồ đồ chơi","Làm mặt số"],2],
+["Dụng cụ vẽ nào KHÔNG cần chuẩn bị khi thiết kế nhà đồ chơi?",["Giấy vẽ A4","Bút chì","Thước kẻ","Com-pa"],3],
+["Bước đầu tiên để thiết kế chiếc bàn là:",["Làm chiếc bàn mẫu","Hình thành ý tưởng về chiếc bàn","Đánh giá và hoàn thiện sản phẩm","Vẽ phác thảo chiếc bàn, lựa chọn vật liệu và vận dụng"],1],
+["Để thiết kế thùng đựng rác cần đáp ứng yêu cầu nào?",["Đựng được rác nhỏ như giấy vụn, vỏ bút chì,…","Đẹp, kích thước nhỏ, không tiện lợi","Chuẩn bị đũa, kéo, hồ dán","Được làm từ các vật liệu khó tìm"],0],
+["Bước nào quan trọng nhất để thiết kế một sản phẩm?",["Lên ý tưởng thiết kế","Bắt tay vào thiết kế","Tìm được dụng cụ phù hợp","Chọn được màu sắc vật liệu"],0]
+],
+o:[
+["Câu 8. Nối các bước thiết kế đồng hồ đồ chơi","Bước 1 → Hình thành ý tưởng về chiếc đồng hồ đồ chơi\nBước 2 → Vẽ phác thảo và lựa chọn vật liệu, dụng cụ\nBước 3 → Làm sản phẩm mẫu\nBước 4 → Đánh giá và hoàn thiện chiếc đồng hồ đồ chơi"]
+],
+e:[
+["Kể tên những công việc chính cần thực hiện để thiết kế mô hình nhà đồ chơi.","- Bước 1: Hình thành ý tưởng về sản phẩm\n- Bước 2: Vẽ phác thảo sản phẩm và lựa chọn vật liệu, dụng cụ làm mô hình\n- Bước 3: Làm sản phẩm mẫu: thân nhà, mái nhà, vẽ mái ngói, cửa,…\n- Bước 4: Đánh giá và hoàn thiện sản phẩm"],
+["Bạn Minh làm hộp đựng bút nhưng không vẽ phác thảo mà bắt tay làm ngay. Em có đồng tình không? Vì sao?","- Em không đồng tình với việc làm của Minh.\n- Việc vẽ phác thảo giúp hình dung hình dạng, kích thước của sản phẩm, lựa chọn vật liệu và dụng cụ phù hợp, tiết kiệm thời gian, công sức và hạn chế sai sót."]
+]},
+{t:"Bài 5: Sử dụng điện thoại",
+m:[
+["Đâu KHÔNG phải là quy tắc khi sử dụng điện thoại?",["Chào hỏi, xưng danh và nêu mục đích của cuộc gọi","Thể hiện rõ thái độ không thân thiện và bất lịch sự","Giọng nói từ tốn, vừa phải","Không bất ngờ kết thúc điện thoại"],1],
+["Nội dung nào KHÔNG phải là lưu ý khi sử dụng điện thoại?",["Sử dụng với thời gian vừa phải","Đảm bảo an toàn và bảo mật thông tin","Sử dụng khi đang sạc pin và khi pin yếu","Sử dụng với thời gian dài"],2],
+["Tổng đài quốc gia bảo vệ trẻ em hoạt động:",["Liên tục 24h trong ngày","Liên tục từ 8h đến 20h","Liên tục từ 7h đến 17h","Liên tục từ 9h đến 21h"],0],
+["Để sử dụng điện thoại an toàn và tiết kiệm, em cần thực hiện hành động nào?",["Tắt các ứng dụng không sử dụng, điều chỉnh độ sáng màn hình hợp lý và không sử dụng điện thoại khi sạc","Dùng liên tục suốt ngày và chỉ dùng ứng dụng giải trí","Mở tất cả ứng dụng và để điện thoại sạc suốt đêm","Không cần tắt ứng dụng không dùng"],0],
+["Điều nào đúng khi bảo vệ dữ liệu cá nhân?",["Luôn chia sẻ mật khẩu cho bạn bè","Tắt chế độ bảo mật, không cần khóa màn hình","Cài đặt mật khẩu, vân tay hoặc nhận diện khuôn mặt để bảo vệ thông tin cá nhân","Sử dụng điện thoại ở bất kỳ nơi nào mà không cần bảo vệ dữ liệu"],2],
+["Cần chú ý điều gì để đảm bảo an toàn và bảo vệ sức khỏe khi dùng điện thoại?",["Để điện thoại gần cơ thể khi ngủ","Sử dụng trong thời gian hợp lí và giữ khoảng cách phù hợp giữa mắt và màn hình","Dùng liên tục trong thời gian dài không nghỉ","Không cần giữ điện thoại xa đầu khi sử dụng"],1]
+],
+o:[],
+e:[
+["Nêu lợi ích và tác hại của việc sử dụng điện thoại thông minh.","Lợi ích:\n+ Cung cấp nhanh chóng thông tin qua internet\n+ Kết nối mọi lúc, mọi nơi, giao tiếp thuận lợi\n+ Nghe nhạc, xem phim, chơi game, đọc sách…\n+ Hỗ trợ làm việc từ xa\n+ Hỗ trợ sức khỏe qua ứng dụng theo dõi sức khỏe, ăn uống, tập luyện…\nTác hại:\n+ Ảnh hưởng sức khỏe: mỏi mắt, đau đầu, rối loạn giấc ngủ…\n+ Nghiện và phụ thuộc\n+ Hạn chế giao tiếp trực tiếp\n+ Mất an toàn thông tin"],
+["Đề xuất một số cách sử dụng điện thoại hiệu quả và an toàn.","- Không sử dụng khi đang sạc và khi pin yếu\n- Chỉ sử dụng khi cần thiết\n- Đảm bảo an toàn, bảo mật thông tin\n- Không sử dụng khi đang lái xe\n- Đảm bảo quy tắc giao tiếp: nói từ tốn, thái độ thân thiện, lịch sự…"],
+["Nếu có người lạ nhắn tin rủ em đi chơi hoặc yêu cầu cung cấp thông tin cá nhân, địa chỉ nhà, em sẽ xử lí thế nào?","- Không nhận lời đi chơi với người lạ\n- Không cung cấp thông tin cá nhân, địa chỉ nhà\n- Ngừng liên lạc, chặn số điện thoại hoặc tài khoản của người lạ\n- Báo ngay cho bố mẹ, thầy cô hoặc người lớn đáng tin cậy"],
+["Người lạ nhắn tin yêu cầu họ tên, địa chỉ nhà, số điện thoại của bố mẹ để nhận quà. Em xử lí thế nào? Vì sao?","- Không cung cấp thông tin cá nhân và thông tin của gia đình\n- Không nhấp vào đường liên kết lạ\n- Ngừng liên lạc và báo ngay cho bố mẹ hoặc thầy cô\n* Vì người lạ có thể lợi dụng thông tin cá nhân để lừa đảo, gây nguy hiểm cho bản thân và gia đình."]
+]}
+];
+const out=document.getElementById('out'),nav=document.getElementById('nav'),sc=document.getElementById('sc');
+const histStatus=document.getElementById('histStatus');
+const W={"0-2":"Đáp án theo dấu khoanh trong đề (B), nhưng cả 4 ý đều có vẻ là vai trò của sản phẩm công nghệ. Cần hỏi lại cô.","0-5":"Đáp án theo dấu khoanh trong đề (A), nhưng cả 4 ý đều là mặt trái của máy tính. Cần hỏi lại cô.","0-6":"Dấu khoanh trong đề là D, nhưng đáp án C (hạn chế giao tiếp trực tiếp) hợp lí hơn nên được chọn ở đây. Cần hỏi lại cô.","1-3":"Dấu khoanh trong đề là Gra-ham Beo, nhưng người cải tiến động cơ hơi nước là Giêm Oát nên được chọn ở đây. Cần hỏi lại cô."};
+let cur=0,S=L.map(()=>({d:0,r:0})),summary=null;
+const HKEY='quizcongnghe5hk1_history_v1';
+function addHist(topic,score,total,wrong){
+ try{
+  const h=JSON.parse(localStorage.getItem(HKEY)||'[]');
+  if(!Array.isArray(h))throw new Error('Dữ liệu lịch sử không đúng định dạng.');
+  h.unshift({ts:Date.now(),subject:'Công nghệ 5 – Đề cương HK1',topic:topic,score:score,total:total,wrong:wrong||[]});
+  if(h.length>300)h.length=300;
+  localStorage.setItem(HKEY,JSON.stringify(h));
+  return true;
+ }catch(e){console.error('Không lưu được lịch sử ôn tập Công nghệ 5:',e);return false}
+}
+const K={
+'0-0':{n:4,p:[['Nêu sản phẩm công nghệ (quạt, ti vi, tủ lạnh, xe đạp...)',['quat','ti vi','tu lanh','xe dap','dieu hoa','bong den']],['Tăng năng suất lao động',['nang suat']],['Cải thiện môi trường',['moi truong']],['Đáp ứng nhu cầu đi lại, ăn ở, giải trí',['di lai','an o','giai tri']],['Hạn chế phát thải hiệu ứng nhà kính',['nha kinh','phat thai']],['Giảm gánh nặng kinh tế khi dùng điện',['kinh te','ganh nang','tiet kiem']]]},
+'0-1':{n:4,p:[['Lệ thuộc vào sản phẩm công nghệ',['le thuoc','phu thuoc']],['Hạn chế giao tiếp trực tiếp',['giao tiep']],['Mất an toàn thông tin',['an toan thong tin','mat thong tin']],['Ảnh hưởng đến sức khỏe',['suc khoe']],['Tạo rác thải',['rac thai']],['Thông tin sai lệch, tin giả',['sai lech','gia mao','tin gia']]]},
+'1-0':{n:4,p:[['Ham tìm tòi, học hỏi',['tim toi','hoc hoi']],['Tò mò khoa học',['to mo']],['Chịu khó quan sát',['quan sat']],['Kiên trì',['kien tri']],['Nhẫn nại',['nhan nai']],['Không ngại khó, không sợ thất bại',['khong ngai','khong so','that bai','kho khan']]]},
+'2-0':{n:4,p:[['Hình thành ý tưởng',['y tuong']],['Vẽ phác thảo, chọn vật liệu, dụng cụ',['phac thao','vat lieu']],['Làm sản phẩm mẫu',['san pham mau','lam mau']],['Đánh giá và hoàn thiện',['danh gia','hoan thien']]]},
+'3-0':{n:4,p:[['Hình thành ý tưởng',['y tuong']],['Vẽ phác thảo, chọn vật liệu, dụng cụ',['phac thao','vat lieu']],['Làm sản phẩm mẫu (thân nhà, mái nhà, cửa...)',['san pham mau','than nha','mai nha']],['Đánh giá và hoàn thiện',['danh gia','hoan thien']]]},
+'3-1':{n:4,p:[['Không đồng tình với Minh',['khong dong tinh']],['Hình dung hình dạng, kích thước',['hinh dang','kich thuoc','hinh dung']],['Chọn vật liệu, dụng cụ phù hợp',['vat lieu','dung cu']],['Tiết kiệm thời gian, công sức',['tiet kiem','thoi gian','cong suc']],['Hạn chế sai sót',['sai sot']]]},
+'4-0':{n:6,p:[['Lợi ích: thông tin nhanh qua internet',['internet','nhanh chong']],['Lợi ích: kết nối mọi lúc, mọi nơi',['ket noi','moi luc']],['Lợi ích: giải trí (nghe nhạc, xem phim, game, đọc sách)',['nghe nhac','xem phim','game','doc sach','giai tri']],['Lợi ích: hỗ trợ làm việc từ xa',['tu xa']],['Lợi ích: ứng dụng theo dõi sức khỏe, ăn uống, tập luyện',['theo doi','an uong','tap luyen']],['Tác hại: mỏi mắt, đau đầu, rối loạn giấc ngủ',['moi mat','dau dau','mat ngu','roi loan']],['Tác hại: nghiện và phụ thuộc',['nghien','phu thuoc']],['Tác hại: hạn chế giao tiếp trực tiếp',['han che giao tiep','truc tiep']],['Tác hại: mất an toàn thông tin',['mat an toan','mat thong tin','lo thong tin']]]},
+'4-1':{n:3,p:[['Không dùng khi đang sạc, pin yếu',['sac','pin']],['Chỉ dùng khi cần thiết',['can thiet']],['Đảm bảo an toàn, bảo mật thông tin',['bao mat','an toan']],['Không dùng khi lái xe',['lai xe']],['Giao tiếp từ tốn, thân thiện, lịch sự',['tu ton','than thien','lich su']]]},
+'4-2':{n:3,p:[['Không nhận lời đi chơi với người lạ',['khong nhan loi','khong di']],['Không cung cấp thông tin cá nhân, địa chỉ',['khong cung cap']],['Ngừng liên lạc, chặn số/tài khoản',['chan','ngung lien lac']],['Báo bố mẹ, thầy cô, người lớn tin cậy',['bo me','thay co','nguoi lon']]]},
+'4-3':{n:3,p:[['Không cung cấp thông tin cá nhân, gia đình',['khong cung cap']],['Không nhấp vào liên kết lạ',['lien ket','nhap vao']],['Ngừng liên lạc, báo bố mẹ, thầy cô',['bao','ngung lien lac']],['Giải thích: người lạ có thể lừa đảo, gây nguy hiểm',['lua dao','nguy hiem','loi dung']]]}};
+const nz=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
+function ess(x,i,topicIndex,displayIndex){const c=document.createElement('div');c.className='card';const ti=topicIndex==null?cur:topicIndex,k=K[ti+'-'+i];
+ c.innerHTML='<p class="q"></p><textarea placeholder="Viết câu trả lời của em..."></textarea><button class="chk">Chấm điểm</button><div class="res"></div>';
+ c.children[0].textContent='Câu '+(displayIndex==null?i+1:displayIndex)+'. '+x[0];
+ const ta=c.children[1],r=c.children[3];
+ c.children[2].onclick=()=>{const t=nz(ta.value);if(!t.trim()){r.textContent='Hãy viết câu trả lời trước nhé.';return}
+  let m=0,h='';k.p.forEach(p=>{const ok=p[1].some(w=>t.includes(w));if(ok)m++;h+='<div>'+(ok?'✅':'⬜')+' <span></span></div>'});
+  const s=m>=k.n?10:Math.round(m/k.n*100)/10;
+  r.innerHTML='<b>Điểm: '+s+'/10</b> ('+m+' ý đúng, cần '+k.n+' ý để đạt tối đa)'+h+'<details><summary>Xem đáp án mẫu</summary><div class="a"></div></details>';
+  r.querySelectorAll('span').forEach((e,j)=>e.textContent=k.p[j][0]);
+  r.querySelector('.a').textContent=x[1]};
+ return c}
+function upd(){const s=S[cur];sc.textContent='Điểm: '+s.r+'/'+s.d+' (trên '+L[cur].m.length+' câu)'}
+function det(q,a){const d=document.createElement('details');d.className='card';d.innerHTML='<summary></summary><div class="a"></div>';d.firstChild.textContent=q;d.lastChild.textContent=a;return d}
+function sample(items,count){const a=items.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,count)}
+function makeSummary(){
+ const mc=[],essays=[];
+ L.forEach((l,topicIndex)=>{l.m.forEach((q,index)=>mc.push({q:q,index:index,topicIndex:topicIndex}));l.e.forEach((q,index)=>essays.push({q:q,index:index,topicIndex:topicIndex}))});
+ return {mc:sample(mc,8),essays:sample(essays,2),mcAnswers:Array(8).fill(null),essayAnswers:Array(2).fill(''),done:false};
+}
+function updateSummaryProgress(){
+ const done=summary.mcAnswers.filter(x=>x!==null).length+summary.essayAnswers.filter(x=>x.trim()).length;
+ sc.textContent='Quiz tổng hợp: hoàn thành '+done+'/10 câu';
+ const submit=document.getElementById('summarySubmit');
+ if(submit)submit.disabled=done!==10||summary.done;
+ const progress=document.getElementById('summaryProgress');
+ if(progress)progress.textContent=done===10?'Đã đủ 10 câu. Bấm “Nộp bài” để xem điểm và đáp án.':'Đã hoàn thành '+done+'/10 câu. Điểm chỉ hiện sau khi nộp đủ.';
+}
+function submitSummary(){
+ if(summary.done||summary.mcAnswers.some(a=>a===null)||summary.essayAnswers.some(a=>!a.trim()))return;
+ summary.done=true;
+ let mcCorrect=0,essayTotal=0,allSaved=true;
+ const letters='ABCD';
+ summary.mc.forEach((item,n)=>{
+  const q=item.q,selected=summary.mcAnswers[n],correct=selected===q[2],card=out.querySelector('[data-summary-mc="'+n+'"]');
+  if(correct)mcCorrect++;
+  card.querySelectorAll('.o').forEach((b,j)=>{b.disabled=true;if(j===q[2])b.classList.add('ok');if(j===selected&&!correct)b.classList.add('no')});
+  const saved=addHist('Quiz tổng hợp – Trắc nghiệm',correct?1:0,1,correct?[]:[{q:'Câu '+(n+1)+' ('+L[item.topicIndex].t.split(':')[0]+'). '+q[0],your:letters[selected]+'. '+q[1][selected],correct:letters[q[2]]+'. '+q[1][q[2]]}]);
+  if(!saved)allSaved=false;
+ });
+ summary.essays.forEach((item,i)=>{
+  const k=K[item.topicIndex+'-'+item.index],answer=nz(summary.essayAnswers[i]);
+  const matched=k.p.map(p=>p[1].some(w=>answer.includes(w)));
+  const m=matched.filter(Boolean).length,s=m>=k.n?10:Math.round(m/k.n*100)/10;
+  const missed=k.p.filter((p,j)=>!matched[j]).map(p=>({q:item.q[0],your:'Chưa nhận diện ý này trong câu trả lời',correct:p[0]}));
+  const saved=addHist('Quiz tổng hợp – Tự luận',s,10,s<10?missed:[]);
+  if(!saved)allSaved=false;
+  essayTotal+=s;
+  const card=out.querySelector('[data-summary-essay="'+i+'"]'),result=card.querySelector('.res');
+  const rows=matched.map(ok=>'<div>'+(ok?'✅':'⬜')+' <span></span></div>').join('');
+  result.innerHTML='<b>Điểm: '+s+'/10</b> ('+m+' ý đúng, cần '+k.n+' ý để đạt tối đa)'+rows+(saved?'':'<p role="status">Không lưu được lịch sử trên thiết bị này.</p>')+'<details><summary>Xem đáp án mẫu</summary><div class="a"></div></details>';
+  result.querySelectorAll('span').forEach((e,j)=>e.textContent=k.p[j][0]);
+  result.querySelector('.a').textContent=item.q[1];
+  card.querySelector('textarea').readOnly=true;
+ });
+ const progress=document.getElementById('summaryProgress');
+ progress.textContent='Đã nộp bài. Trắc nghiệm: '+mcCorrect+'/8 · Tự luận: '+essayTotal+'/20.';
+ document.getElementById('summarySubmit').disabled=true;
+ sc.textContent='Điểm quiz: trắc nghiệm '+mcCorrect+'/8 · tự luận '+essayTotal+'/20';
+ histStatus.textContent=allSaved?'Đã lưu lịch sử':'Không lưu được toàn bộ lịch sử';
+}
+function renderSummary(){
+ const h=t=>{const e=document.createElement('h2');e.textContent=t;out.append(e)};
+ h('I. Trắc nghiệm (8 câu ngẫu nhiên)');
+ const note=document.createElement('p');note.className='sub';note.textContent='Chọn một đáp án cho mỗi câu. Đáp án và điểm chỉ hiện sau khi hoàn thành cả 10 câu.';out.append(note);
+ const letters='ABCD';
+ summary.mc.forEach((item,n)=>{
+  const q=item.q,c=document.createElement('div');c.className='card';c.dataset.summaryMc=n;
+  const p=document.createElement('p');p.className='q';p.textContent='Câu '+(n+1)+'. ('+L[item.topicIndex].t.split(':')[0]+') '+q[0];c.append(p);
+  const warning=W[item.topicIndex+'-'+item.index];
+  if(warning){const w=document.createElement('div');w.className='warn';w.textContent='⚠️ Đáp án có thể sai: '+warning;c.append(w)}
+  const bs=q[1].map((t,i)=>{const b=document.createElement('button');b.className='o';b.textContent=letters[i]+'. '+t;
+   b.onclick=()=>{if(summary.done)return;summary.mcAnswers[n]=i;bs.forEach((x,j)=>x.classList.toggle('chosen',j===i));updateSummaryProgress()};
+   c.append(b);return b});
+  out.append(c);
+ });
+ h('II. Tự luận (2 câu ngẫu nhiên)');
+ const essayNote=document.createElement('p');essayNote.className='sub';essayNote.textContent='Viết câu trả lời cho cả hai câu. Điểm và đáp án mẫu sẽ hiện sau khi nộp đủ 10 câu.';out.append(essayNote);
+ summary.essays.forEach((item,i)=>{
+  const card=document.createElement('div');card.className='card';card.dataset.summaryEssay=i;
+  const p=document.createElement('p');p.className='q';p.textContent='Câu '+(i+1)+'. '+item.q[0];card.append(p);
+  const textarea=document.createElement('textarea');textarea.placeholder='Viết câu trả lời của em...';textarea.addEventListener('input',()=>{summary.essayAnswers[i]=textarea.value;updateSummaryProgress()});card.append(textarea);
+  const result=document.createElement('div');result.className='res';card.append(result);out.append(card);
+ });
+ const progress=document.createElement('p');progress.id='summaryProgress';progress.setAttribute('role','status');out.append(progress);
+ const submit=document.createElement('button');submit.id='summarySubmit';submit.className='chk';submit.type='button';submit.textContent='Nộp bài';submit.disabled=true;submit.onclick=submitSummary;out.append(submit);
+ updateSummaryProgress();
+}
+function render(){
+ histStatus.textContent='';
+ nav.children[0].classList.toggle('on',cur===-1);
+ L.forEach((l,i)=>nav.children[i+1].classList.toggle('on',i==cur));
+ out.innerHTML='';
+ if(cur===-1){renderSummary();window.scrollTo(0,0);return}
+ const l=L[cur],k='ABCD';
+ const h=t=>{const e=document.createElement('h2');e.textContent=t;out.append(e)};
+ h('I. Trắc nghiệm');
+ l.m.forEach((q,n)=>{
+  const c=document.createElement('div');c.className='card';
+  const p=document.createElement('p');p.className='q';p.textContent='Câu '+(n+1)+'. '+q[0];c.append(p);
+  const w=W[cur+'-'+n];if(w){const x=document.createElement('div');x.className='warn';x.textContent='⚠️ Đáp án có thể sai: '+w;c.append(x)}
+  const bs=q[1].map((t,i)=>{const b=document.createElement('button');b.className='o';b.textContent=k[i]+'. '+t;
+   b.onclick=()=>{bs.forEach((x,j)=>{x.disabled=true;if(j==q[2])x.classList.add('ok')});
+    const correct=i==q[2];S[cur].d++;if(correct)S[cur].r++;else b.classList.add('no');upd()};
+   c.append(b);return b});
+  out.append(c)});
+ if(l.o.length){h('Câu hỏi ghi nhớ (nối, điền, đúng/sai)');l.o.forEach(x=>out.append(det(x[0],x[1])))}
+ h('II. Tự luận (viết câu trả lời rồi bấm Chấm điểm)');
+ const nt=document.createElement('p');nt.className='sub';nt.textContent='Chấm tự động theo từ khóa của các ý đúng, chỉ mang tính tham khảo. Có thể viết có dấu hoặc không dấu.';out.append(nt);
+ l.e.forEach((x,i)=>out.append(ess(x,i,cur,i+1)));
+ upd();window.scrollTo(0,0)}
+const summaryButton=document.createElement('button');summaryButton.type='button';summaryButton.textContent='Quiz tổng hợp';summaryButton.title='Làm ngẫu nhiên 8 câu trắc nghiệm và 2 câu tự luận';summaryButton.onclick=()=>{cur=-1;summary=makeSummary();render()};nav.append(summaryButton);
+L.forEach((l,i)=>{const b=document.createElement('button');b.textContent=l.t.split(':')[0];b.title=l.t;b.onclick=()=>{cur=i;render()};nav.append(b)});
+document.getElementById('rs').onclick=()=>{if(cur===-1)summary=makeSummary();else S[cur]={d:0,r:0};histStatus.textContent='';render()};
+render();
+</script>
+</body>
+</html>
