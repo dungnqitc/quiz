@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ôn tập Tiếng Anh 8 – HK1</title>
-<meta name="claude:search" content="Trang ôn tập Tiếng Anh lớp 8 học kỳ I năm học 2026-2027 gồm tóm tắt ngữ pháp (câu hỏi, danh từ, lượng từ, mạo từ, tương lai đơn, câu điều kiện loại 1), luyện tập có giải thích đáp án và quiz 20 câu ngẫu nhiên có tính điểm. Còn gọi là đề cương ôn thi cuối kỳ.">
+<meta name="claude:search" content="Trang ôn tập Tiếng Anh lớp 8 học kỳ I năm học 2026-2027 gồm tóm tắt ngữ pháp, luyện tập có giải thích đáp án và quiz theo kỹ năng Listening, Language, Reading, Writing chấm theo thang 10.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap">
 <style>
 :root{--ink:#1b2a41;--paper:#fbfdff;--line:#d3e6f3;--card:#fff;--acc:#2456a6;--soft:#e7eefb;--ok:#1a8f4c;--okb:#e3f6ea;--bad:#c9372c;--badb:#fdeae8;--mute:#5b6b7f;--exp:#fff8e6;--warn:#b54708;
@@ -46,6 +46,11 @@ th{background:var(--soft)}
 .bar{position:sticky;top:calc(env(safe-area-inset-top,0px) + 60px);background:var(--card);border:2px solid var(--ink);border-radius:12px;padding:8px 12px;margin-bottom:18px;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700}
 .btn{padding:8px 16px;border:2px solid var(--ink);border-radius:10px;background:var(--acc);color:#fff;font:700 .9rem "Be Vietnam Pro",system-ui,sans-serif;cursor:pointer}
 .btn.g{background:var(--card);color:var(--ink)}
+.listen-card{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.listen-status{color:var(--mute);font-size:.88rem}
+.essay-input{display:block;width:100%;min-height:150px;resize:vertical;padding:10px;border:2px solid var(--ink);border-radius:10px;background:var(--paper);color:var(--ink);font:inherit}
+.rubric{font-size:.9rem;color:var(--mute)}
+.rubric li{margin:3px 0}
 .res{text-align:center}
 .res .big{font-size:2.2rem;font-weight:800;color:var(--acc);line-height:1.2}
 .res .ten{font-size:1.1rem;font-weight:700}
@@ -59,7 +64,7 @@ th{background:var(--soft)}
 <a class="back" href="on-tap-de-cuong-hk1-lop8.html">← Về Đề cương HK1</a>
 <h1>Ôn tập Tiếng Anh 8 – Học kỳ I</h1>
 <p class="sub">Năm học 2026 – 2027 · Units 1–6</p>
-<div class="tabs"><button id="t1" class="on">Lý thuyết</button><button id="t2">Luyện tập</button><button id="t3">Quiz 20 câu</button></div>
+<div class="tabs"><button id="t1" class="on">Lý thuyết</button><button id="t2">Luyện tập</button><button id="t3">Quiz theo kỹ năng</button></div>
 
 <section id="theory">
 <div class="card"><h2>1. Câu hỏi Yes/No &amp; Wh-</h2>
@@ -273,7 +278,7 @@ var Q=[
 ["Which sentence is NOT true?",["Pollution causes health problems.","Cities are always crowded.","It costs a lot to live in a big city.","Crime is not a serious problem in big cities."],3]
 ];
 var EXP=["<b>detest + V-ing</b> (ghét làm gì). Các động từ chỉ sở thích như like, love, enjoy, fancy, detest, hate đều theo sau bởi V-ing.", "<b>be keen on + V-ing</b> (say mê, thích làm gì). Giới từ cố định là <i>on</i>.", "<b>fancy + V-ing</b> (thích, muốn làm gì): Do you fancy going out…? ", "<b>prefer V-ing to V-ing</b> (thích làm gì hơn làm gì): prefers playing … to watching.", "So sánh hơn của trạng từ ngắn: <b>hard → harder</b> + than. <i>hardly</i> có nghĩa là “hầu như không”, không dùng ở đây.", "<i>safely</i> là trạng từ dài nên so sánh hơn dùng <b>more safely</b> + than.", "<i>slowly</i> là trạng từ dài (đuôi -ly) nên dùng <b>more slowly</b> + than.", "<i>fluently</i> là trạng từ nên dùng <b>more fluently</b> (không dùng tính từ <i>fluent</i> để bổ nghĩa cho động từ speak).", "<b>chase away</b> bad luck = xua đuổi vận xui. take on = đảm nhận, look for = tìm kiếm, keep on = tiếp tục.", "<b>hold</b> a festival = tổ chức lễ hội (cần tân ngữ). happen, occur, take place là nội động từ, không có tân ngữ đi sau.", "<b>keep + N + alive</b> = giữ cho … luôn tồn tại. Sau tân ngữ cần một tính từ chỉ trạng thái nên chọn <i>alive</i>.", "Fish and chips (cá chiên và khoai tây chiên) là món ăn nổi tiếng của <b>England</b> (nước Anh).", "Món cà ri (curry) phổ biến ở <b>India</b> (Ấn Độ).", "<b>interact with</b> sb = tương tác, giao tiếp với ai. Học trực tuyến ít giúp Mai tương tác với thầy cô và bạn bè.", "Lời rủ “How about going out for dinner?” được đáp lại bằng <b>It’s a good idea.</b> (đồng ý). Các đáp án còn lại không phù hợp ngữ cảnh.", "<b>connect with</b> friends = kết nối với bạn bè. collect = sưu tập, detest = ghét, browse = duyệt web.", "<b>surf the net</b> = lướt mạng. Cấu trúc: spend time + V-ing → spending … surfing the net.", "<b>herd</b> the buffaloes = chăn (dắt) đàn trâu. plough = cày, load = chất hàng, dry = phơi khô.", "<b>hospitality</b> = lòng hiếu khách, phù hợp với ngữ cảnh dân làng đối xử tốt với khách đến thăm.", "<b>The custom of + V-ing</b> = phong tục làm gì. “It’s the custom that” và “There is a tradition that” cần một mệnh đề đầy đủ, không đi trước V-ing.", "Theo đáp án của đề: cây nêu ngày Tết được trang trí bằng <b>small bells and lanterns</b> (chuông nhỏ và đèn lồng).", "<b>raise awareness</b> = nâng cao nhận thức. <i>rise</i> là nội động từ (không có tân ngữ).", "<b>McDonald’s</b> là chuỗi đồ ăn nhanh của Mỹ, nổi tiếng với bánh <b>hamburgers</b>.", "Hỏi “Will John pass the exam?” cần câu trả lời cho dự đoán: <b>I’m absolutely sure he will.</b> (Tôi hoàn toàn chắc anh ấy sẽ đỗ).", "Nam đáp lại thông tin về thói quen của gia đình Lan bằng câu thể hiện sự quan tâm, ngạc nhiên: <b>Really?</b> (Thật vậy sao?).", "<b>I think I will + V</b>: quyết định, dự đoán ngay lúc nói dùng thì tương lai đơn → will go.", "Chỗ trống cần dạng <b>will + V</b> (tương lai đơn) để nói về dự định/lời hứa: I will finish … Đáp án B là cặp “will finish – will”.", "<b>promise + will/won’t + V</b>: lời hứa dùng tương lai đơn. “I promise I won’t tell anyone!” = Tôi hứa sẽ không nói với ai.", "Sau <b>I think</b>, dự đoán về tương lai dùng <b>will + V</b> → will become.", "Câu điều kiện loại 1: <b>If + S + V (hiện tại đơn), S + will + V</b>. Chủ ngữ <i>I</i> nên dùng <b>don’t feel</b>.", "Sau giới từ <i>of</i> và tính từ <i>great form</i> cần một danh từ: <b>expression</b> (sự biểu đạt).", "<i>Meetings</i> là danh từ số nhiều, câu bị động hiện tại đơn: <b>are held</b>.", "Đại từ quan hệ thay cho danh từ chỉ người (<i>volunteers</i>), làm chủ ngữ: <b>who</b>.", "Sau danh từ <i>high-speed Internet</i> cần danh từ ghép: <b>Internet connection</b> (kết nối Internet).", "<b>thanks to</b> + N = nhờ có. <i>because</i> cần một mệnh đề; <i>despite</i> mang nghĩa “mặc dù”.", "<b>between</b> A and B = giữa hai nhóm (người dân và đội cứu hộ).", "Nghĩa của câu: con gái đang trở nên <b>independent</b> (tự lập) và thích tự làm mọi thứ. (Đề gốc ghi D, nhưng theo nghĩa và ngữ pháp, A đúng.)", "Trong <b>climb</b> /klaɪm/, chữ <i>b</i> là âm câm; các từ còn lại đọc /b/.", "Trong <b>cupboard</b> /ˈkʌbəd/, chữ <i>p</i> là âm câm; các từ còn lại đọc /p/.", "<b>express</b> /ɪkˈspres/ có <i>e</i> đọc /ɪ/; các từ còn lại có <i>e</i> đọc /e/.", "<b>head</b> /hed/ đọc /e/; greet, weave, each đều có âm /iː/.", "<b>tribal</b> /ˈtraɪbl/ có <i>i</i> đọc /aɪ/; các từ còn lại có <i>i</i> đọc /ɪ/.", "<b>basic</b> /ˈbeɪsɪk/ có <i>s</i> đọc /s/; design, preserve, physical có <i>s</i> đọc /z/.", "<b>thank</b> /θæŋk/ có <i>n</i> đọc /ŋ/; các từ còn lại có <i>n</i> đọc /n/.", "<b>recognize</b> /ˈrekəɡnaɪz/ có <i>o</i> đọc /ə/; các từ còn lại có <i>o</i> đọc /ɒ/.", "Theo đề, từ có phần đuôi -ed đọc khác là <b>confused</b> (/d/). Các tính từ wicked, beloved, naked đọc -ed là /ɪd/.", "<b>avoid</b> /əˈvɔɪd/ nhấn âm 2; famous, common, staple nhấn âm 1.", "<b>disagree</b> /ˌdɪsəˈɡriː/ nhấn âm 3; occasion, tradition, expensive nhấn âm 2.", "<b>maintain</b> /meɪnˈteɪn/ nhấn âm 2; harmful, lifestyle, freedom nhấn âm 1.", "<b>online</b> nhấn âm 2 (/ɒnˈlaɪn/) theo đáp án của đề; healthy, hurry, modern nhấn âm 1.", "<b>improve</b> /ɪmˈpruːv/ nhấn âm 2; habit, native, famous nhấn âm 1.", "<b>village</b> /ˈvɪlɪdʒ/ nhấn âm 1; bamboo, away, obey nhấn âm 2.", "<b>maintain</b> nhấn âm 2; custom, worship, midnight nhấn âm 1.", "<b>respect</b> /rɪˈspekt/ nhấn âm 2; mention, expert, worship nhấn âm 1.", "<b>complement</b> /ˈkɒmplɪmənt/ nhấn âm 1; pagoda, society, tradition nhấn âm 2.", "<b>explain</b> /ɪkˈspleɪn/ nhấn âm 2; custom, chopstick, manner nhấn âm 1.", "<b>dragon</b> /ˈdræɡən/ có <i>a</i> đọc /æ/; fable, brave, tale có <i>a</i> đọc /eɪ/.", "<b>decorate</b> /ˈdekəreɪt/ nhấn âm 1; solution, intention, exciting nhấn âm 2.", "<b>improve</b> /ɪmˈpruːv/ nhấn âm 2; habit, native, famous nhấn âm 1.", "“Would you like to…?” là lời mời → động từ tường thuật <b>invited</b>; <i>tomorrow</i> đổi thành <b>the following day</b>.", "“Remember to…” là lời nhắc → <b>reminded sb to V</b>.", "<b>used to + V</b>: diễn tả thói quen trong quá khứ nay không còn. Many children used to learn weaving…", "Dùng <b>that</b> (hoặc which) thay cho vật: the wooden statue <b>that</b> a local artisan made last year. Chỉ một đáp án đủ nghĩa và đúng ngữ pháp.", "Điều kiện loại 1: <b>If + hiện tại đơn, will + V</b>. Không dùng will trong mệnh đề If; <i>Unless</i> sai nghĩa.", "<b>hand sth to sb</b> (đưa vật cho ai) và <b>to + V</b> chỉ mục đích: hand bowls to the elders with both hands to show respect.", "<b>because + mệnh đề</b> đổi thành <b>because of + cụm danh từ</b>: because of the serious damage to the communal house.", "<b>spend + thời gian + V-ing</b>: Local women spend several hours weaving traditional clothing each day.", "Dùng <b>where</b> chỉ nơi chốn, theo sau là mệnh đề đúng trật tự: the place where villagers hold … (không đảo trợ động từ).", "<b>After + V-ing</b> khi hai hành động có cùng chủ ngữ (visitors): After watching the procession, visitors took pictures of the traditional costumes.", "Biển cấm hút thuốc: <b>Smoking is not allowed at all in this area.</b>", "Biển “Keep off the grass”: không giẫm lên cỏ để giữ cỏ tốt (<b>You should not walk on the grass to keep it healthy.</b>).", "Biển cửa thoát hiểm (Emergency exit): chỉ dùng khi cần ra ngoài nhanh trong trường hợp khẩn cấp.", "Thông báo cấm hút thuốc trong nhà, hãy ra khu vực hút thuốc bên ngoài. (Đề gốc ghi D, nhưng nội dung cấm hút thuốc nên đáp án A phù hợp.)", "Thông báo cấm mang thức ăn, đồ uống vào: hãy dùng xong trước khi vào (<b>Do not bring food or drinks inside. Finish them first.</b>).", "Biển yêu cầu giữ trật tự: <b>You should not talk loudly in this area.</b> (không nói to ở khu vực này).", "Đọc giờ trên thông báo: sự kiện bắt đầu lúc <b>3 PM</b>.", "<b>stay within the rules</b> = tuân thủ trong phạm vi các quy định. into/outside/under không đúng kết hợp từ.", "Sau <i>introduce yourself to</i> dùng tính từ sở hữu: <b>your neighbors</b>. (Dạng không mạo từ cũng có thể đúng, đáp án theo đề.)", "<b>Listen to</b> noise levels = chú ý đến mức độ ồn (theo đáp án của đề). Watch/Look đi với at, Refer đi với to nhưng nghĩa không hợp.", "Câu mệnh lệnh bắt đầu bằng động từ nguyên mẫu: <b>contact</b> the building manager immediately.", "<b>wait for</b> sb = chờ ai.", "Sau tính từ <i>careful</i> + giới từ <i>of</i> cần danh từ: <b>careful preparation of</b> traditional dishes.", "<i>changes</i> là danh từ đếm được số nhiều nên dùng <b>many</b> (brought many changes).", "Có từ <i>than</i> → so sánh hơn: <b>deeper</b> respect (deep là tính từ ngắn).", "<b>community</b> (cộng đồng): Our local community is launching a new program.", "<i>Meetings</i> số nhiều + bị động hiện tại đơn: <b>are held</b>.", "<b>who</b> thay cho danh từ chỉ người <i>volunteers</i>, làm chủ ngữ của “are willing to…”.", "Câu nói về kết quả trong tương lai khi mọi người cùng làm việc: <b>will be created</b>. (Dạng “is” cũng có thể đúng, đáp án theo đề.)", "<b>traditional lifestyle</b> = lối sống truyền thống của mỗi dân tộc.", "<b>play an important role</b> = đóng vai trò quan trọng (cụm cố định với <i>play</i>).", "<b>family gathering</b> = buổi họp mặt gia đình.", "<b>give up</b> practices = từ bỏ những tập tục từng định hướng cuộc sống hàng ngày. look after = chăm sóc, turn into = biến thành, come across = tình cờ gặp.", "<b>as many … as possible</b> = càng nhiều càng tốt (customs là danh từ đếm được số nhiều).", "<b>record</b> interviews, folk songs… = ghi âm/ghi lại để trưng bày. replace, ignore, damage không hợp nghĩa.", "Chỗ trống (1) là câu mở đầu giải thích Tết: <b>C. It is a special occasion for family reunions</b> (dịp đặc biệt để sum họp gia đình).", "Chỗ trống (2) làm chủ ngữ của “is also a beloved tradition”, nên dùng danh động từ: <b>A. Making banh chung together on New Year’s Eve</b>.", "Chỗ trống (3) là chủ ngữ của “often receive lucky money…”: <b>D. Children wearing their new traditional clothes</b>.", "Chỗ trống (4) đứng trước dấu phẩy, mở đầu câu kết bằng cụm giới từ: <b>B. By preserving these meaningful customs</b>.", "Chỗ trống (1) giới thiệu xu hướng ở đoạn sau nói về bài học trực tuyến: <b>C. Online learning has become a common trend</b>.", "Chỗ trống (2) là chủ ngữ của “allows learners to study at their own pace”: <b>D. Using interactive educational apps</b>.", "Chỗ trống (3) là chủ ngữ của “can help young people stay active”: <b>A. Joining outdoor sports clubs after school</b>.", "Chỗ trống (4) mở đầu câu kết với cụm “By + V-ing”: <b>B. By managing screen time wisely</b>.", "Chỗ trống (37) nối tiếp ý “thu hút nhiều người, đặc biệt là giới trẻ”: <b>C. this has affected their lifestyle</b>. (Đáp án suy ra từ ngữ cảnh.)", "Chỗ trống (38) nêu hậu quả của sự nghiện công nghệ: <b>A. it has resulted in negative effects on people’s life and their mental health</b>. (Suy ra từ ngữ cảnh.)", "Chỗ trống (39) là câu khái quát đứng trước “It just depends on how the person uses the gadget”: <b>B. Technology has both negative and positive impacts on people’s lives</b>. (Suy ra từ ngữ cảnh.)", "Chỗ trống (40) mở đầu câu mô tả những người nghiện thiết bị: <b>D. They spend most of their time on electronic devices that they don’t even realise.</b> (Suy ra từ ngữ cảnh.)", "<b>the latest news</b> = tin tức mới nhất. last = cuối cùng/vừa qua, later = muộn hơn, late = muộn.", "Trạng từ bổ nghĩa cho động từ <i>go</i>: <b>smoothly</b> (trôi chảy).", "<b>much more convenient</b>: much đứng trước more để nhấn mạnh so sánh hơn của tính từ dài.", "Thứ tự hợp lý: <b>b</b> (đăng ký xong nhanh nhưng gặp vấn đề) → <b>c</b> (nhận thông báo lỗi khi đăng nhập) → <b>a</b> (xác minh email rồi nhớ ra quên mật khẩu).", "Câu kết tự nhiên cho đoạn kể chuyện gặp sự cố đăng ký tài khoản: <b>Eventually, I managed to reset my password and access my account.</b>", "Thứ tự hợp lý: <b>c</b> (không có nhiều thiết bị hiện đại) → <b>a</b> (sống ở làng, đi xe đạp hoặc đi bộ) → <b>b</b> (khi khám phá làng, nhận ra sự yên bình, truyền thống).", "Câu kết nên tổng kết nội dung đoạn: <b>We enjoyed learning about the traditional way of life in Vietnam.</b>", "<b>b</b> có “Thirdly” nên đứng cuối. Thứ tự hợp lý: <b>c</b> (bệnh viện) → <b>a</b> (thư viện, công viên) → <b>b</b> (giao thông).", "Câu kết nên tổng kết ý nghĩa của các dịch vụ công: <b>It is important for residents to know how to use these services effectively.</b> (Đáp án B cũng có thể hợp lý, theo đề chọn A.)", "<b>sharp</b> (đứng sau giờ) = đúng giờ, chính xác. Vì vậy “7 pm sharp” = <b>exactly 7 pm</b>.", "“You’re kidding!” (bạn đùa à!) có thể diễn đạt bằng Are you kidding me?, You’re joking!, You’re winding me up!. Cả ba đều đúng → <b>All are correct</b>.", "Chủ ngữ <i>Our community</i> (số ít) → <b>tries</b>; <b>try to + V</b> (cố gắng làm gì).", "Có <i>last month</i> → thì quá khứ đơn, chủ động: <b>Local residents joined a clean-up campaign last month.</b>", "Đoạn 2: controlling shape, dryness and heat requires considerable experience → <b>Artisans must control the shape, dryness, and heat.</b>", "<b>limit</b> (hạn chế) trái nghĩa với <b>expand</b> (mở rộng). control/reduce/protect không trái nghĩa.", "Bài đọc nói đây là một truyền thống đặc sắc đang chịu sức ép và cần được hỗ trợ tiếp tục: <b>A distinctive tradition that needs continued support.</b>", "Đoạn 3: nghề gốm có thể tạo thu nhập và gìn giữ phong tục của người Chăm → <b>The craft can support income while safeguarding Chăm customs.</b>", "<b>transmitted</b> = truyền lại (kiến thức được truyền trong gia đình) ≈ <b>passed on</b>.", "Đoạn 1: “women artisans move around the clay object and form it by hand. This physical method…” → <b>moving around the clay and shaping it by hand</b>.", "Bài đọc: “There are countless job opportunities and activities to occupy your time.” → <b>countless job opportunities and activities to occupy your time</b>.", "Bài đọc: “…there are also more people competing for a single job.” → <b>more competition for a single job</b>.", "Thành ngữ <b>cost an arm and a leg</b> = rất đắt (tốn rất nhiều tiền).", "Theo đáp án của đề, thành phố không hoàn hảo cho người hướng nội (introverted). Bài đọc cũng nói người ghét lái xe trong giao thông đông đúc không hợp với thành phố lớn.", "Bài đọc: “There is always more crime in a big city.” → câu <b>Crime is not a serious problem in big cities</b> là câu <b>sai</b>."];
-var $=function(i){return document.getElementById(i)},L='ABCD',QUIZ_N=20;
+var $=function(i){return document.getElementById(i)},L='ABCD';
 function strip(s){return String(s).replace(/<[^>]*>/g,'').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim()}
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
 
@@ -316,63 +321,181 @@ function upd(){$('score').textContent='Điểm: '+right+'/'+done+' (tổng '+ITE
 var HKEY='quizanh8hk1_history_v1';
 function addHist(topic,score,total,wrong){try{var h=JSON.parse(localStorage.getItem(HKEY)||'[]');h.unshift({ts:Date.now(),subject:'Tiếng Anh 8 – HK1',topic:topic,score:score,total:total,wrong:wrong||[]});if(h.length>100)h=h.slice(0,100);localStorage.setItem(HKEY,JSON.stringify(h))}catch(e){}}
 
-/* ===== Quiz 20 câu ngẫu nhiên, phủ đủ các chủ đề ===== */
-var qz={items:[],sel:[],sub:false};
+/* ===== Quiz theo tỉ trọng kỹ năng (thang 10) ===== */
+var qz={items:[],sel:[],sub:false,audioCards:[],clips:[]};
+function pickFromPool(pool,count,label){
+ if(pool.length<count)throw new Error('Không đủ câu hỏi cho phần '+label+': cần '+count+', hiện có '+pool.length+'.');
+ return shuffle(pool.slice()).slice(0,count);
+}
+function copyForPart(it,part,points){
+ var copy={};Object.keys(it).forEach(function(k){copy[k]=it[k]});copy.part=part;copy.points=points==null?0.25:points;return copy;
+}
 function pickQuiz(){
- var secs=[],map={};
- ITEMS.forEach(function(it){if(!map[it.sec]){map[it.sec]=[];secs.push(it.sec)}map[it.sec].push(it)});
- var per=Math.max(1,Math.min(2,Math.floor(QUIZ_N/secs.length))),chosen=[],used={};
- secs.forEach(function(s){shuffle(map[s].slice()).slice(0,per).forEach(function(it){chosen.push(it);used[it.n]=1})});
- var rest=ITEMS.filter(function(it){return!used[it.n]});
- shuffle(rest).slice(0,QUIZ_N-chosen.length).forEach(function(it){chosen.push(it)});
- return shuffle(chosen);
+ var language=[
+  {sec:'Ngữ pháp &amp; từ vựng',count:3},
+  {sec:'Tương lai đơn &amp; điều kiện loại 1',count:3},
+  {sec:'Từ loại, quan hệ &amp; giới từ',count:3},
+  {sec:'Phát âm &amp; trọng âm',count:3}
+ ],chosen=[],sections=[];
+ var comprehension=ITEMS.filter(function(it){return it.sec==='Đọc hiểu'});
+ var cham=comprehension.filter(function(it){return it.pas.indexOf('Chăm pottery')>=0});
+ var city=comprehension.filter(function(it){return it.pas.indexOf('Life in the big city')>=0&&!it.w});
+ if(!cham.length||!city.length)throw new Error('Không tìm thấy đủ hai bài nghe trong đề cương.');
+ var clips=[
+  {id:'cham',label:'Bài nghe 1',script:strip(cham[0].pas)},
+  {id:'city',label:'Bài nghe 2',script:strip(city[0].pas)}
+ ];
+ pickFromPool(cham.filter(function(it){return!it.w}),4,'Listening – Chăm pottery').forEach(function(it){var q=copyForPart(it,'listening');q.audioId='cham';chosen.push(q)});
+ pickFromPool(city,4,'Listening – Life in the big city').forEach(function(it){var q=copyForPart(it,'listening');q.audioId='city';chosen.push(q)});
+ sections.push({id:'listening',title:'I. LISTENING · 8 câu · 2,0 điểm'});
+ language.forEach(function(group){
+  var pool=ITEMS.filter(function(it){return it.sec===group.sec&&!it.w});
+  pickFromPool(pool,group.count,group.sec).forEach(function(it){chosen.push(copyForPart(it,'language'))});
+ });
+ sections.push({id:'language',title:'II. LANGUAGE · 12 câu · 3,0 điểm'});
+ var cloze=ITEMS.filter(function(it){return it.sec==='Điền từ vào thông báo / đoạn văn'});
+ var traditions=cloze.filter(function(it){return it.pas.indexOf('Keeping ethnic traditions alive')>=0&&!it.w});
+ var tet=cloze.filter(function(it){return it.pas.indexOf('(Tet)')>=0&&!it.w});
+ pickFromPool(traditions,6,'Reading – Keeping ethnic traditions alive').forEach(function(it){chosen.push(copyForPart(it,'reading',0.3))});
+ pickFromPool(tet,4,'Reading – Tet').forEach(function(it){chosen.push(copyForPart(it,'reading',0.3))});
+ sections.push({id:'reading',title:'III. READING · 10 câu · 3,0 điểm'});
+ var rewrites=ITEMS.filter(function(it){return it.sec==='Câu gián tiếp &amp; viết lại câu'&&!it.w});
+ pickFromPool(rewrites,4,'Writing – viết lại câu').forEach(function(it){chosen.push(copyForPart(it,'rewrite'))});
+ sections.push({id:'rewrite',title:'IV. WRITING · 4 câu viết lại · 1,0 điểm'});
+ return {items:chosen,sections:sections,clips:clips};
+}
+function getSentenceCount(text){
+ var parts=text.match(/[^.!?]+[.!?]+|[^.!?]+$/g)||[];
+ return parts.filter(function(s){return/[A-Za-z]/.test(s)}).length;
+}
+function getEssayRubric(text){
+ var words=text.match(/[A-Za-z0-9]+(?:['’-][A-Za-z0-9]+)*/g)||[];
+ var sentences=getSentenceCount(text);
+ var topic=/\b(pottery|artisan|craft|tradition|traditional|custom|customs|community|income|material|unesco|teach|culture)\b/i.test(text);
+ var links=text.match(/\b(first|then|next|also|because|finally|usually|together|for example)\b/gi)||[];
+ var checks=[
+  {label:'Viết đủ 8–10 câu',ok:sentences>=8&&sentences<=10},
+  {label:'Viết ít nhất 60 từ',ok:words.length>=60},
+  {label:'Có từ vựng liên quan đến nghề gốm Chăm trong bài đọc',ok:topic},
+  {label:'Dùng ít nhất 2 từ/cụm từ nối ý',ok:links.length>=2}
+ ];
+ var points=checks.filter(function(x){return x.ok}).length/4;
+ return {sentences:sentences,words:words.length,checks:checks,points:points};
 }
 function quizProg(){
  var k=0;qz.sel.forEach(function(v){if(v!=null)k++});
- $('qprog').textContent=qz.sub?'Đã nộp bài':'Đã chọn '+k+'/'+qz.items.length+' câu';
+ var essay=document.getElementById('essayAnswer'),sentenceCount=essay?getSentenceCount(essay.value):0;
+ $('qprog').textContent=qz.sub?'Đã nộp bài':'Đã chọn '+k+'/'+qz.items.length+' câu trắc nghiệm · đoạn văn: '+sentenceCount+' câu';
+}
+function playListening(script,button,status,transcript){
+ if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){
+  status.textContent='Trình duyệt không hỗ trợ phát giọng nói; mở bản lời nghe bên dưới để tiếp tục.';
+  transcript.hidden=false;transcript.open=true;return;
+ }
+ window.speechSynthesis.cancel();
+ var utterance=new SpeechSynthesisUtterance(script),token=++qz.speechToken;
+ utterance.lang='en-US';utterance.rate=0.88;
+ button.disabled=true;button.textContent='Đang phát…';status.textContent='Đang phát đoạn nghe bằng giọng đọc của trình duyệt.';
+ utterance.onend=function(){
+  if(token!==qz.speechToken)return;
+  button.disabled=false;button.textContent='Nghe lại';status.textContent='Đã phát xong. Bạn có thể nghe lại.';
+ };
+ utterance.onerror=function(){
+  if(token!==qz.speechToken)return;
+  button.disabled=false;button.textContent='Thử phát lại';status.textContent='Không phát được giọng đọc. Mở bản lời nghe bên dưới để tiếp tục.';
+  transcript.hidden=false;transcript.open=true;
+ };
+ window.speechSynthesis.speak(utterance);
+}
+function addAudioCard(box,clip){
+ var card=document.createElement('div');card.className='card listen-card';
+ var button=document.createElement('button');button.className='btn';button.textContent='Phát '+clip.label;
+ var status=document.createElement('span');status.className='listen-status';status.textContent='Nghe đoạn văn rồi trả lời 4 câu bên dưới.';
+ var transcript=document.createElement('details');transcript.className='pas';transcript.hidden=true;
+ var summary=document.createElement('summary');summary.textContent='Bản lời nghe';
+ var text=document.createElement('p');text.textContent=clip.script;
+ transcript.appendChild(summary);transcript.appendChild(text);
+ button.onclick=function(){playListening(clip.script,button,status,transcript)};
+ card.appendChild(button);card.appendChild(status);card.appendChild(transcript);box.appendChild(card);
+ qz.audioCards.push(transcript);
+}
+function addQuestion(box,it,index){
+ var c=document.createElement('div');c.className='card q';c.dataset.questionIndex=index;
+ var h='<p>Câu '+(index+1)+'. '+it.q+'</p>';
+ if(it.pas&&it.part==='reading')h='<details class="pas"><summary>Đoạn đọc</summary><div>'+it.pas+'</div></details>'+h;
+ if(it.ctx)h='<div class="pas"><b>Đoạn văn:</b> '+it.ctx+'</div>'+h;
+ c.innerHTML=h;
+ it.o.forEach(function(t,k){var b=document.createElement('button');b.className='o';b.textContent=L[k]+'. '+t;
+  b.onclick=function(){if(qz.sub)return;qz.sel[index]=k;
+   var bs=c.querySelectorAll('.o');for(var m=0;m<bs.length;m++)bs[m].classList.remove('sel');b.classList.add('sel');quizProg()};
+  c.appendChild(b)});
+ box.appendChild(c);
 }
 function buildQuiz(){
- qz={items:pickQuiz(),sel:[],sub:false};
- var box=$('qbox');box.innerHTML='';$('qres').innerHTML='';
- $('qsub').hidden=false;
- qz.items.forEach(function(it,i){
-  var c=document.createElement('div');c.className='card q';
-  var h='<p>Câu '+(i+1)+'. '+it.q+'</p>';
-  if(it.pas)h='<details class="pas" open><summary>Đoạn văn</summary><div>'+it.pas+'</div></details>'+h;
-  if(it.ctx)h='<div class="pas"><b>Đoạn văn:</b> '+it.ctx+'</div>'+h;
-  c.innerHTML=h;
-  it.o.forEach(function(t,k){var b=document.createElement('button');b.className='o';b.textContent=L[k]+'. '+t;
-   b.onclick=function(){if(qz.sub)return;qz.sel[i]=k;
-    var bs=c.querySelectorAll('.o');for(var m=0;m<bs.length;m++)bs[m].classList.remove('sel');b.classList.add('sel');quizProg()};
-   c.appendChild(b)});
-  box.appendChild(c);
+ if(window.speechSynthesis)window.speechSynthesis.cancel();
+ var picked=pickQuiz();qz={items:picked.items,sections:picked.sections,clips:picked.clips,sel:[],sub:false,audioCards:[],speechToken:0};
+ var box=$('qbox');box.innerHTML='';$('qres').innerHTML='';$('qsub').hidden=false;
+ var intro=document.createElement('div');intro.className='card';
+ intro.innerHTML='<h2>Cấu trúc đề · thang 10</h2><p>Listening: 8 câu (2,0 điểm) · Language: 12 câu (3,0 điểm) · Reading: 10 câu từ 2 đoạn văn (3,0 điểm) · Writing: 4 câu viết lại (1,0 điểm) + 1 đoạn văn (1,0 điểm).</p><p>Câu hỏi và đoạn nghe đều lấy từ nội dung có sẵn trong đề cương; TTS chỉ đọc lại nguyên văn đoạn đọc.</p><p>Mỗi câu trắc nghiệm Listening/Language/Writing được 0,25 điểm; mỗi câu Reading được 0,30 điểm.</p>';
+ box.appendChild(intro);
+ var idx=0,lastAudio='';
+ qz.sections.forEach(function(section){
+  var heading=document.createElement('div');heading.className='sec';heading.textContent=section.title;box.appendChild(heading);
+  var items=qz.items.filter(function(it){return it.part===section.id});
+  items.forEach(function(it){
+   if(it.audioId&&it.audioId!==lastAudio){
+    var clip=qz.clips.filter(function(x){return x.id===it.audioId})[0];
+    if(clip)addAudioCard(box,clip);
+    lastAudio=it.audioId;
+   }
+   addQuestion(box,it,idx++);
+  });
  });
+ var essayCard=document.createElement('div');essayCard.className='card q';
+ essayCard.innerHTML='<p>Dựa vào bài đọc về gốm Chăm, viết một đoạn văn 8–10 câu giải thích vì sao nghề gốm này có giá trị và cần được tiếp tục gìn giữ. Chỉ sử dụng thông tin trong bài đọc.</p><ul class="rubric"><li>0,25 điểm: đủ 8–10 câu.</li><li>0,25 điểm: ít nhất 60 từ.</li><li>0,25 điểm: có từ vựng trong bài đọc.</li><li>0,25 điểm: dùng ít nhất 2 từ/cụm từ nối ý.</li></ul><p class="nt">Checklist chỉ đánh giá cấu trúc và từ khóa, không chấm chính xác ngữ pháp hay chất lượng diễn đạt.</p>';
+ var textarea=document.createElement('textarea');textarea.id='essayAnswer';textarea.className='essay-input';textarea.setAttribute('aria-label','Đoạn văn tiếng Anh');
+ textarea.placeholder='Write your paragraph here (8–10 sentences)…';textarea.addEventListener('input',quizProg);
+ essayCard.appendChild(textarea);box.appendChild(essayCard);
  quizProg();
 }
 function submitQuiz(){
  if(qz.sub)return;
  var left=0;qz.items.forEach(function(it,i){if(qz.sel[i]==null)left++});
- if(left>0&&!confirm('Còn '+left+' câu chưa chọn đáp án. Vẫn nộp bài?'))return;
- qz.sub=true;var score=0,wrong=[],cards=$('qbox').children;
+ var essay=document.getElementById('essayAnswer'),essayText=essay?essay.value.trim():'';
+ if(!essayText)left++;
+ if(left>0&&!confirm('Còn '+left+' mục chưa hoàn thành (câu trắc nghiệm hoặc đoạn văn). Vẫn nộp bài?'))return;
+ if(window.speechSynthesis){qz.speechToken++;window.speechSynthesis.cancel()}
+ qz.sub=true;var score=0,wrong=[],partScores={listening:0,language:0,reading:0,rewrite:0};
  qz.items.forEach(function(it,i){
-  var c=cards[i],bs=c.querySelectorAll('.o'),s=qz.sel[i];
+  var c=$('qbox').querySelector('[data-question-index="'+i+'"]'),bs=c.querySelectorAll('.o'),s=qz.sel[i];
   for(var m=0;m<bs.length;m++){bs[m].disabled=true;bs[m].classList.remove('sel')}
   bs[it.a].classList.add('ok');
-  if(s==it.a)score++;else{
+  if(s==it.a){score+=it.points;partScores[it.part]+=it.points}else{
    if(s!=null)bs[s].classList.add('no');
    wrong.push({q:'Câu '+(i+1)+'. '+strip(it.q).slice(0,300),your:s!=null?L[s]+'. '+it.o[s]:'',correct:L[it.a]+'. '+it.o[it.a]});
   }
   c.insertAdjacentHTML('beforeend',expHTML(it));
  });
- var total=qz.items.length,ten=(score*10/total).toFixed(1).replace(/\.0$/,'').replace('.',',');
- var msg=score==total?'Tuyệt vời! Con làm đúng tất cả 🎉':score*100/total>=80?'Rất tốt! Cố thêm chút nữa nhé 💪':score*100/total>=50?'Khá ổn, xem lại các câu sai bên dưới nhé 📖':'Đừng nản, ôn lại lý thuyết rồi thử đề mới nhé 🌱';
- $('qres').innerHTML='<div class="card res"><div class="big">'+score+'/'+total+'</div><div class="ten">'+ten+' điểm (thang 10)</div><div class="msg">'+msg+'</div></div>';
- $('qsub').hidden=true;quizProg();addHist('Quiz '+total+' câu',score,total,wrong);
+ var rubric=getEssayRubric(essayText);
+ score+=rubric.points;
+ rubric.checks.forEach(function(check){
+  if(!check.ok)wrong.push({q:'Đoạn văn: '+check.label,your:'Chưa đạt checklist',correct:check.label});
+ });
+ if(essay)essay.disabled=true;
+ qz.audioCards.forEach(function(card){card.hidden=false});
+ var total=10,finalScore=Number(score.toFixed(2));
+ function fmt(n){return n.toFixed(2).replace(/\.?0+$/,'').replace('.',',')}
+ var msg=finalScore===10?'Tuyệt vời! Con đạt tối đa 🎉':finalScore>=8?'Rất tốt! Cố thêm chút nữa nhé 💪':finalScore>=5?'Khá ổn, xem lại các câu sai bên dưới nhé 📖':'Đừng nản, ôn lại lý thuyết rồi thử đề mới nhé 🌱';
+ var breakdown='<p>Listening '+fmt(partScores.listening)+'/2 · Language '+fmt(partScores.language)+'/3 · Reading '+fmt(partScores.reading)+'/3 · Viết lại '+fmt(partScores.rewrite)+'/1 · Đoạn văn '+fmt(rubric.points)+'/1</p>';
+ var rubricResult='<ul class="rubric">'+rubric.checks.map(function(x){return '<li>'+(x.ok?'✓ ':'✗ ')+x.label+' — '+(x.ok?'0,25':'0')+' điểm</li>'}).join('')+'</ul><p>'+rubric.sentences+' câu · '+rubric.words+' từ. Điểm đoạn văn chỉ là ước lượng theo checklist; không đánh giá chính xác ngữ pháp.</p>';
+ $('qres').innerHTML='<div class="card res"><div class="big">'+fmt(finalScore)+'/10</div><div class="ten">Điểm theo thang 10</div><div class="msg">'+msg+'</div>'+breakdown+rubricResult+'</div>';
+ $('qsub').hidden=true;quizProg();addHist('Quiz theo kỹ năng',finalScore,total,wrong);
  window.scrollTo(0,0);
 }
 
 /* ===== Tab ===== */
 function tab(n){
+ if(n!==3&&window.speechSynthesis){qz.speechToken++;window.speechSynthesis.cancel()}
  ['theory','practice','quizsec'].forEach(function(id,i){$(id).className=(i+1==n)?'':'hide'});
  ['t1','t2','t3'].forEach(function(id,i){$(id).className=(i+1==n)?'on':''});
  window.scrollTo(0,0);
