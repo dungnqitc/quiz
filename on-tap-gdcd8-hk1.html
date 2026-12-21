@@ -52,6 +52,17 @@ main{padding:8px 16px 48px}
 table{border-collapse:collapse;font-size:.82rem;white-space:nowrap}
 td,th{border:1px solid var(--line);padding:3px 7px;text-align:center}
 th{background:var(--soft)}
+.o.sel{border-color:var(--acc);background:var(--soft);font-weight:700}
+.tf button.sel{background:var(--soft);border-color:var(--acc);color:var(--acc)}
+.qz h2{font-size:1.15rem;font-weight:800;margin:6px 0 12px}
+.qz .pt{color:var(--mute);font-size:.85rem;font-weight:500}
+.qz textarea{width:100%;margin-top:6px;padding:8px 10px;border:2px solid var(--ink);border-radius:10px;background:var(--paper);color:var(--ink);font:inherit}
+.qz .res{margin-top:8px;font-weight:700}.qz .res.ok{color:var(--ok)}.qz .res.no{color:var(--bad)}
+.qz .acts{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 20px}
+.qz .acts button{border:2px solid var(--ink);background:var(--acc);color:var(--onacc);border-radius:10px;padding:9px 16px;font:700 .95rem "Be Vietnam Pro",system-ui,sans-serif;cursor:pointer}
+.qz .acts button+button{background:var(--card);color:var(--ink)}
+.qz button:disabled{opacity:.55;cursor:default}
+.qz .sum{font-weight:800;font-size:1.05rem}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -77,7 +88,7 @@ const MC=[["Cách ứng xử nào dưới đây <b>không</b> góp phần vào v
 const TF=[["Để chuẩn bị cho kì thi cuối học kì I, giáo viên lớp 8E yêu cầu học sinh làm đề ôn tập và chuẩn bị trước đáp án cho các câu hỏi trong bộ đề soạn sẵn. Thấy vậy, Hoài nói với các bạn cùng bàn chia nhau mỗi bạn làm một môn sau đó tổng hợp lại nộp cho giáo viên, làm như vậy vừa nhanh mà bạn nào cũng có sản phẩm nộp. Đồng tình với Hoài, Hoa bổ sung thêm ý kiến là chúng ta lấy trong sách giải các bài đã có sẵn để đỡ mất thời gian tập văn nghệ cho dịp cuối năm. Thấy vậy, Lan kịch liệt phản đối cho rằng đó là làm đối phó không hiệu quả.", [["Chia nhau mỗi bạn làm một bài tập rồi gộp lại như ý kiến của bạn Hoài không phải là ý tưởng sáng tạo.", 1, "Chỉ là chia việc để làm cho xong, không có tìm tòi cách học mới."], ["Ý tưởng của bạn Hoa thể hiện sự học tập tích cực, sáng tạo.", 0, "Chép sách giải là đối phó."], ["Bạn Lan phản đối ý tưởng của bạn Hoài và Hoa là đã thể hiện việc bảo vệ lẽ phải.", 1, "Lan bảo vệ điều đúng đắn."], ["Bạn Lan nên trao đổi với bạn Hoài và bạn Hoa và giải thích để các bạn biết cách làm như vậy là mang tính đối phó.", 1, "Cách ứng xử đúng, thiện chí."]]], ["Trường trung học cơ sở X tổ chức buổi “Trồng cây gây rừng” cho học sinh lớp 8 vào sáng Chủ nhật, do Đoàn trường tổ chức. Lớp 8A đặt mục tiêu mỗi bạn sẽ trồng và chăm sóc tối thiếu từ 3 cây trở lên vì vậy đa số các bạn học sinh rất hào hứng tham gia. Tuy nhiên, các bạn C, D, H không muốn tham gia hoạt động này nên đã lấy lý do là bố mẹ không cho tham gia. Các bạn cho rằng trồng cây gây rừng là trách nhiệm của người lớn, không phải của học sinh trung học cơ sở.", [["Hoạt động trồng cây, gây rừng là biện pháp để bảo vệ tài nguyên và môi trường.", 1, ""], ["Các bạn C, D, H lấy lý do bố mẹ không cho tham gia để từ chối hoạt động này là biểu hiện của bạo lực gia đình.", 0, "Đó là viện cớ trốn tránh, không phải bạo lực gia đình."], ["Việc các bạn học sinh hào hứng tham gia phong trào trồng cây là vừa thể hiện ý thức lao động tự giác, tích cực vừa thể hiện ý thức bảo vệ tài nguyên và môi trường.", 1, ""], ["Các bạn C,D,H cho rằng trồng cây không phải là việc làm của học sinh chính là bảo vệ lẽ phải.", 0, "Bảo vệ môi trường là trách nhiệm của mọi công dân."]]], ["Bạn A thành lập nhóm để tham gia cuộc thi do nhà trường tổ chức vào dịp 22/12. Trong buổi họp nhóm, A đưa ra kế hoạch dự thi với nội dung tìm hiểu biểu hiện về truyền thống kiên cường chống giặc ngoại xâm, G lên tiếng phản đối vì cho rằng trong thời đại 4.0 hiện nay, không nên khơi gợi lại những truyền thống đã xưa cũ, nên tìm một truyền thống nào hợp thời hơn, một số bạn trong nhóm đã đồng tình với G và đưa ra quan điểm là tìm hiểu về xu hướng trang phục các dân tộc trên thế giới thì bị bạn A phản đối cho rằng chúng ta nên tìm hiểu các truyền thống của dân tộc mình, tìm hiểu các dân tộc khác trên thế giới không có giá trị mà lại mất nhiều thời gian.", [["Kiên trường chống giặc ngoại xâm là không phải là truyền thống tốt đẹp của dân tộc ta.", 0, "Đây là truyền thống tốt đẹp."], ["Bạn G phản đối kế hoạch của bạn A chính là thể hiện quan điểm bảo vệ lẽ phải.", 0, "G phủ nhận giá trị truyền thống."], ["Ý kiến của bạn A cho rằng chỉ nên tìm hiểu truyền thống của dân tộc mình là chưa tôn trọng sự đa dạng của các dân tộc.", 1, ""], ["Bạn D đưa ra quan điểm tìm hiểu trang phục các dân tộc trên thế giới là chưa viết giữ gìn và phát huy truyền thống văn hóa dân tộc.", 0, "Tìm hiểu dân tộc khác là tôn trọng sự đa dạng, không mâu thuẫn với giữ gìn truyền thống."]]], ["Gần đây, công việc kinh doanh của anh Đức không được thuận lợi dẫn đến thua lỗ, nợ nần. Chán nản nên anh hay say xỉn, chửi bới nhục mạ vợ con là ăn hại, không giúp đỡ được gì. Toàn bộ trang trải trong gia đình một mình chị Hạnh vợ anh lo liệu. Để đạt được mục tiêu bán 1000 sản phẩm mỗi tháng, chị Hạnh đã nỗ lực không ngừng giới thiệu sản phẩm đến khách hàng qua nhiều kênh thông tin khác nhau như nhắn tin bằng các ứng dụng mạng xã hội, gửi thư điện tử, gọi điện thoại,... bất kể ngày đêm. Đặc biệt để khách hàng tin tưởng, khi giới thiệu chị thường phóng đại công dụng của sản phẩm cũng như ít đề cập đến một số tác dụng phụ khi sử dụng sản phẩm của mình.", [["Hành vi chửi bới nhục mạ vợ con của anh Đức không phải là hành vi bạo lực trong gia đình.", 0, "Đó là bạo lực tinh thần."], ["Nỗ lực giới thiệu sản phẩm tới khách hàng qua các ứng dụng khác nhau bất kể ngày đêm là thể hiện thái độ lao động cần cù.", 1, ""], ["Chị Hạnh giới thiệu phóng đại về công dụng của sản phẩm là đã tôn trọng lẽ phải.", 0, "Đó là thiếu trung thực, lừa dối khách hàng."], ["Chị Hạnh vừa bị bạo lực về mặt tinh thần vừa bị bạo lực về mặt kinh tế.", 1, "Bị xúc phạm và phải gánh toàn bộ chi phí gia đình."]]]];
 const ES=[["Câu 1. Tình huống: Vào giờ ra chơi, có một bạn trong lớp bị mất tiền và nghi ngờ bạn K là người lấy nên đã nói với lớp trưởng. Sau đó, lớp trưởng đến hỏi bạn K để làm rõ sự việc. Ngay lúc đó, bạn V là bạn ngồi cùng bàn, mặc dù không thích bạn K nhưng đã lên tiếng để minh oan cho bạn K. Bạn V nói với lớp trưởng: “Thời điểm đó, bạn K đang sân trường”. Khi bạn K hỏi bạn V vì sao lại giúp mình, bạn V đáp: “Sự thật thì cần được bảo vệ bạn ạ!”.<br><b>Câu hỏi:</b><br>- Em có đồng tình với cách ứng xử của bạn V không? Vì sao?<br>- Nếu là bạn K, em sẽ nói gì với bạn V?", "<b>Đồng tình</b>: V đã bảo vệ lẽ phải, đặt sự thật lên trên tình cảm cá nhân, giúp bạn thoát oan, giúp lớp công bằng, đoàn kết hơn.<br><b>Nếu là K</b>: “Cảm ơn bạn đã tin và giúp mình dù chúng mình chưa thân. Bạn thật trung thực, dũng cảm; mình sẽ học tập bạn.”"], ["Câu 2. Tình huống: Trên đường đi học về, bạn T vô tình chứng kiến cảnh bạn M đang bị nhóm của bạn K đe doạ. Thấy bạn T đi đến, bạn K cảnh cáo rằng: “Nếu không muốn bị đòn thì phải giữ im lặng”. Bạn Vì sợ bị liên luỵ nên bạn T đã từ chối khi bạn M yêu cầu làm chứng để tố cáo nhóm của bạn K với giáo viên chủ nhiệm.<br><b>Câu hỏi:</b><br>- Em có đồng tình với hành động của bạn T không? Vì sao?<br>- Nếu là bạn T, em sẽ làm gì?", "<b>Không đồng tình</b>: T thấy sai trái mà im lặng, không bảo vệ lẽ phải, vô tình tiếp tay cho hành vi bắt nạt.<br><b>Nếu là T</b>: báo ngay giáo viên chủ nhiệm/nhà trường, đồng ý làm chứng cho M; động viên M, kể với cha mẹ; nhờ thầy cô, bạn bè hỗ trợ để đảm bảo an toàn cho mình."], ["Câu 3. Bảo vệ lẽ phải là gì? Vì sao chúng ta cần phải bảo vệ lẽ phải. Học sinh cần làm gì để bảo vệ lẽ phải?", "<b>Khái niệm</b>: công nhận, ủng hộ, tuân theo và bảo vệ điều đúng đắn, phù hợp đạo lí và lợi ích chung; đấu tranh với điều sai trái.<br><b>Vì sao</b>: đẩy lùi cái sai; củng cố niềm tin vào cộng đồng, pháp luật; xây dựng xã hội công bằng, văn minh; giúp bản thân sống trung thực, được tôn trọng.<br><b>Học sinh cần</b>: nhận biết đúng – sai; dũng cảm nói lên sự thật; bảo vệ bạn bị oan; không a dua, bao che; tố cáo việc sai với thầy cô, người lớn; chấp hành nội quy, pháp luật."], ["Câu 4. Thế nào là lao động cần cù, sáng tạo? Nêu những biểu hiện của lao động cần cù, sáng tạo trong học tập và trong cuộc sống hàng ngày.", "<b>Khái niệm</b>: cần cù là siêng năng, chịu khó, bền bỉ, tự giác; sáng tạo là suy nghĩ, tìm tòi cái mới, cải tiến cách làm để nâng cao chất lượng, hiệu quả.<br><b>Học tập</b>: chăm chỉ làm bài, tự giác học; tìm phương pháp học hay (sơ đồ tư duy, nhóm học tập); không chép sách giải, không đối phó.<br><b>Cuộc sống</b>: làm việc nhà, giúp đỡ gia đình có kế hoạch; cải tiến cách làm, tận dụng đồ tái chế; kiên trì vượt khó."]];
 const $=s=>document.querySelector(s),app=$('#app'),nav=$('#nav');
-const tabs=[["Lý thuyết",th],["Trắc nghiệm",mc],["Đúng / Sai",tf],["Tự luận",es]];
+const tabs=[["Lý thuyết",th],["Trắc nghiệm",mc],["Đúng / Sai",tf],["Tự luận",es],["Quiz tổng hợp",quizTab]];
 tabs.forEach(([n,f],i)=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>{[...nav.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');app.innerHTML='';f();scrollTo(0,0)};nav.appendChild(b)});
 function th(){TH.forEach(([t,l])=>app.insertAdjacentHTML('beforeend',`<div class="card"><h3>${t}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`))}
 function mc(){let ok=0,done=0;
@@ -97,6 +108,89 @@ d.appendChild(r)});app.appendChild(d)})}
 function es(){ES.forEach(([q,a])=>{const d=document.createElement('div');d.className='card';
 d.innerHTML=`<div class="q">${q}</div><button class="sh">Xem gợi ý trả lời</button><div class="ans">${a}</div>`;
 d.querySelector('.sh').onclick=()=>d.querySelector('.ans').classList.toggle('show');app.appendChild(d)})}
+
+/* ===== Quiz tổng hợp (cấu trúc 3 – 4 – 3) ===== */
+const HKEY='quizgdcd8hk1_history_v1';
+function addHist(topic,score,total,wrong){
+ try{
+  const h=JSON.parse(localStorage.getItem(HKEY)||'[]');
+  if(!Array.isArray(h))throw new Error('Dữ liệu lịch sử không đúng định dạng.');
+  h.unshift({ts:Date.now(),subject:'GDCD 8 – Đề cương HK1',topic:topic,score:score,total:total,wrong:wrong||[]});
+  if(h.length>300)h.length=300;
+  localStorage.setItem(HKEY,JSON.stringify(h));
+  return true;
+ }catch(e){console.error('Không lưu được lịch sử GDCD 8:',e);return false}
+}
+/* Barem tự luận theo thứ tự ES: n = số ý cần có để đạt điểm tối đa; p = [ý, từ khoá]. Từ khoá có dấu so khớp nguyên dấu, không dấu so khớp sau khi bỏ dấu. */
+const EKEY=[
+{n:4,p:[['Đồng tình với cách ứng xử của V',['đồng tình','dong y','tan thanh','ung ho']],['V bảo vệ lẽ phải, sự thật',['le phai','su that','trung thuc']],['Đặt sự thật lên trên tình cảm cá nhân (dù không thích K)',['khong thich','tinh cam','ca nhan']],['Giúp K thoát oan, lớp công bằng, đoàn kết',['oan','cong bang','doan ket']],['Nếu là K: cảm ơn V',['cảm ơn','cam on']],['Khen V trung thực, dũng cảm; sẽ học tập V',['dung cam','hoc tap','trung thuc']]]},
+{n:4,p:[['Không đồng tình với hành động của T',['không đồng tình','khong dong y','khong tan thanh','phản đối']],['T im lặng trước cái sai, không bảo vệ lẽ phải',['im lang','le phai','cai sai']],['Vô tình tiếp tay cho hành vi bắt nạt',['tiep tay','bat nat','dung tung','bao che']],['Báo giáo viên chủ nhiệm / nhà trường',['giao vien','thay co','co giao','thay giao','nha truong','chu nhiem']],['Đồng ý làm chứng cho M',['lam chung']],['Kể với cha mẹ, nhờ người lớn hỗ trợ để an toàn',['cha me','bo me','nguoi lon','an toan','ho tro']]]},
+{n:4,p:[['Khái niệm: công nhận, ủng hộ, tuân theo, bảo vệ điều đúng đắn',['cong nhan','ung ho','tuan theo','dung dan']],['Đấu tranh với điều sai trái',['sai trai','dau tranh','cai sai']],['Vì sao: đẩy lùi cái sai',['day lui']],['Củng cố niềm tin vào cộng đồng, pháp luật',['niem tin','phap luat','cong dong']],['Xã hội công bằng, văn minh',['cong bang','van minh']],['HS: dũng cảm nói lên sự thật, không a dua, bao che',['dung cam','su that','a dua','bao che','noi that']],['HS: bảo vệ bạn bị oan, báo thầy cô, chấp hành nội quy',['oan','thay co','noi quy','to cao']]]},
+{n:4,p:[['Cần cù: siêng năng, chịu khó, bền bỉ, tự giác',['sieng nang','chiu kho','ben bi','tu giac','cham chi']],['Sáng tạo: tìm tòi cái mới, cải tiến cách làm',['tim toi','cai tien','cai moi','sang tao']],['Nâng cao chất lượng, hiệu quả',['chat luong','hieu qua','nang suat']],['Học tập: chăm chỉ, tìm phương pháp học hay',['phuong phap','so do tu duy','hoc nhom','tu hoc','lam bai']],['Không chép sách giải, không đối phó',['sach giai','doi pho']],['Cuộc sống: làm việc nhà có kế hoạch, tái chế, kiên trì vượt khó',['viec nha','ke hoach','tai che','kien tri','vuot kho']]]}];
+const ACC=s=>' '+s.normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim()+' ';
+const PL=s=>ACC(s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/gi,'d'));
+const hasKw=(acc,pl,w)=>/[^\x00-\x7f]/.test(w)?acc.includes(ACC(w)):pl.includes(' '+w+' ');
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const pick=(n,k)=>shuf([...Array(n).keys()]).slice(0,k);
+const fmt=x=>String(Math.round(x*1000)/1000).replace('.',',');
+const plain=h=>{const d=document.createElement('div');d.innerHTML=h;return d.textContent.replace(/\s+/g,' ').trim()};
+const stripNo=h=>h.replace(/^\s*(<b>)?\s*Câu\s*\d+\s*[:.]\s*(<\/b>)?\s*/i,'');
+const QN={mc:12,tf:4,es:2},PTS={mc:.25,tf:1,es:1.5};
+let QZ=null,QS=null;
+function quizTab(){if(!QZ)newQuiz();app.appendChild(QZ)}
+function newQuiz(){
+ QS={done:false,items:[]};
+ if(!QZ){QZ=document.createElement('div');QZ.className='qz'}
+ QZ.innerHTML=`<div class="card"><h3>Quiz tổng hợp – cấu trúc 3 – 4 – 3</h3><ul>
+<li>Phần I. Trắc nghiệm nhiều lựa chọn (3 điểm): ${QN.mc} câu, mỗi câu 0,25 điểm.</li>
+<li>Phần II. Trắc nghiệm Đúng/Sai (4 điểm): ${QN.tf} câu tình huống, mỗi câu 4 ý; mỗi ý đúng 0,25 điểm.</li>
+<li>Phần III. Tự luận (3 điểm): ${QN.es} câu tình huống/liên hệ, mỗi câu 1,5 điểm (chấm tham khảo theo ý chính).</li>
+<li>Câu hỏi chọn ngẫu nhiên từ đề cương; bấm “Nộp bài” để chấm và lưu vào <a href="history.html">Lịch sử</a>.</li></ul></div>`;
+ let no=0;
+ const add=(html,it)=>{const d=document.createElement('div');d.className='card';d.innerHTML=html;QZ.appendChild(d);it.el=d;QS.items.push(it);return it};
+ const head=pts=>`<div class="q"><small>Câu ${++no}.</small> <span class="pt">(${fmt(pts)} điểm)</span></div>`;
+ QZ.insertAdjacentHTML('beforeend','<h2>Phần I. Trắc nghiệm nhiều lựa chọn (3 điểm)</h2>');
+ pick(MC.length,QN.mc).forEach(k=>{const [q,o,a,n]=MC[k];
+  const it=add(head(PTS.mc)+`<div class="q">${stripNo(q)}</div>`+o.map((x,j)=>`<button class="o">${'ABCD'[j]}. ${x}</button>`).join('')+(n?`<div class="note" hidden>${n}</div>`:''),{kind:'mc',a,q:stripNo(q),o,pick:-1});
+  [...it.el.querySelectorAll('.o')].forEach((b,j)=>b.onclick=()=>{if(QS.done)return;it.pick=j;it.el.querySelectorAll('.o').forEach(x=>x.classList.toggle('sel',x==b))})});
+ QZ.insertAdjacentHTML('beforeend','<h2>Phần II. Trắc nghiệm Đúng/Sai (4 điểm)</h2>');
+ pick(TF.length,QN.tf).forEach(k=>{const [s,l]=TF[k];
+  const it=add(head(PTS.tf)+`<div class="sit">${s}</div>`,{kind:'tf',s,l,picks:l.map(()=>null)});
+  l.forEach(([x],j)=>{const r=document.createElement('div');r.className='tf';
+   r.innerHTML=`<span><b>${'abcd'[j]})</b> ${x}<div class="note" hidden></div></span><button>Đ</button><button>S</button>`;
+   const bs=[...r.querySelectorAll('button')];bs.forEach((b,kk)=>b.onclick=()=>{if(QS.done)return;it.picks[j]=kk==0;bs.forEach(y=>y.classList.toggle('sel',y==b))});
+   it.el.appendChild(r)})});
+ QZ.insertAdjacentHTML('beforeend','<h2>Phần III. Tự luận (3 điểm)</h2>');
+ pick(ES.length,QN.es).forEach(k=>add(head(PTS.es)+`<div class="q">${ES[k][0].replace(/^Câu \d+\.\s*/,'')}</div><textarea rows="6" aria-label="Bài làm"></textarea><div class="ans">${ES[k][1]}</div>`,{kind:'es',i:k}));
+ QZ.insertAdjacentHTML('beforeend','<div class="card"><div class="sum" id="qres" role="status">Chưa nộp bài.</div></div><div class="acts"><button id="qsub">Nộp bài</button><button id="qnew">Đề mới</button></div>');
+ QZ.querySelector('#qsub').onclick=submitQuiz;
+ QZ.querySelector('#qnew').onclick=()=>{newQuiz();app.innerHTML='';app.appendChild(QZ);scrollTo(0,0)};
+}
+function res(d,good,text){const p=document.createElement('div');p.className='res '+(good?'ok':'no');p.textContent=text;d.appendChild(p)}
+function submitQuiz(){if(QS.done)return;QS.done=true;
+ const sc={mc:0,tf:0,es:0},wrong=[];
+ QS.items.forEach(it=>{const d=it.el;let s=0;
+  if(it.kind=='mc'){const bs=[...d.querySelectorAll('.o')],good=it.pick==it.a;s=good?PTS.mc:0;
+   bs[it.a].classList.add('ok');if(it.pick>=0&&!good)bs[it.pick].classList.add('no');bs.forEach(b=>{b.classList.remove('sel');b.disabled=true});
+   const nt=d.querySelector('.note');if(nt)nt.hidden=false;
+   if(!good)wrong.push({q:plain(it.q),your:it.pick>=0?plain(it.o[it.pick]):'(chưa chọn)',correct:plain(it.o[it.a])});
+   res(d,good,(good?'✔ Đúng':'✘ Chưa đúng')+` · ${fmt(s)}/${fmt(PTS.mc)} điểm`)}
+  else if(it.kind=='tf'){let ok=0;
+   [...d.querySelectorAll('.tf')].forEach((r,j)=>{const [x,v,w]=it.l[j],[bd,bs]=r.querySelectorAll('button'),right=it.picks[j]===!!v;if(right)ok++;
+    (v?bd:bs).classList.add('ok');if(it.picks[j]!=null&&!right)(it.picks[j]?bd:bs).classList.add('no');[bd,bs].forEach(b=>{b.classList.remove('sel');b.disabled=true});
+    const nt=r.querySelector('.note');nt.hidden=false;nt.textContent='Đáp án: '+(v?'Đúng':'Sai')+(w?' – '+w:'');
+    if(!right)wrong.push({q:plain(it.s).slice(0,100)+'… – ý '+'abcd'[j]+') '+plain(x),your:it.picks[j]==null?'(chưa chọn)':(it.picks[j]?'Đúng':'Sai'),correct:v?'Đúng':'Sai'})});
+   s=ok*PTS.tf/it.l.length;res(d,ok==it.l.length,`Đúng ${ok}/${it.l.length} ý · ${fmt(s)}/${fmt(PTS.tf)} điểm`)}
+  else{const K=EKEY[it.i],ta=d.querySelector('textarea'),acc=ACC(ta.value),pl=PL(ta.value);
+   const hit=K.p.map(p=>p[1].some(w=>hasKw(acc,pl,w))),m=hit.filter(Boolean).length,r=Math.min(1,Math.round(m/K.n*4)/4);s=r*PTS.es;
+   const got=K.p.filter((p,j)=>hit[j]).map(p=>p[0]),miss=K.p.filter((p,j)=>!hit[j]).map(p=>p[0]);
+   ta.disabled=true;d.querySelector('.ans').classList.add('show');
+   if(r<1)wrong.push({q:plain(ES[it.i][0]).slice(0,160),your:ta.value.trim()||'(bỏ trống)',correct:'Cần ít nhất '+K.n+' ý, ví dụ: '+miss.join('; ')});
+   res(d,r>=1,`${fmt(s)}/${fmt(PTS.es)} điểm. `+(got.length?'Ý đã có: '+got.join('; ')+'. ':'Chưa nhận ra ý nào đúng. ')+(r<1?'Cần ít nhất '+K.n+' ý. Gợi ý thêm: '+miss.join('; ')+'.':''))}
+  sc[it.kind]+=s});
+ const total=Math.round((sc.mc+sc.tf+sc.es)*1000)/1000,saved=addHist('Quiz tổng hợp (3 – 4 – 3)',total,10,wrong);
+ QZ.querySelector('#qres').textContent=`Điểm: ${fmt(total)}/10 · Phần I ${fmt(sc.mc)}/3 · Phần II ${fmt(sc.tf)}/4 · Phần III ${fmt(sc.es)}/3. `+(saved?'Đã lưu vào lịch sử.':'Không lưu được lịch sử.');
+ QZ.querySelector('#qsub').disabled=true;QZ.querySelector('#qres').scrollIntoView({block:'center'})}
 nav.children[0].click();
 </script>
 </body>
